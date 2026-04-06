@@ -1,0 +1,285 @@
+<html lang="en"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="">
+    <meta name="author" content="">
+    <link rel="icon" href="../../../../favicon.ico">
+    <title>SENAMHI</title>
+    <link href="../../../../public/lib/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/dashboard.css" rel="stylesheet">
+    <link href="../../../../public/lib/dataTable/css/dataTables.bootstrap4.min.css" rel="stylesheet">
+    <script src="../../../../public/lib/jquery/jquery-3.2.1.min.js"></script>
+    <script src="../../../../public/lib/bootstrap/js/bootstrap.min.js"></script>
+    <script>
+        var dat = '';;
+        if (dat == '') {
+            $('#iframeestatipo').css('display', 'none');
+            $('#iframecaptcha').css('display', 'block');
+
+        } else {
+            $('#iframeestatipo').css('display', 'block');
+            $('#iframecaptcha').css('display', 'none');
+        }
+    </script>
+                <script type="text/javascript">
+                const dataPromedioDiario = [17.495, 17.565, 17.595, , 17.6575, 17.6875, 17.705, 17.7575, 17.8425, 17.8225, , 17.895, 17.8925, 17.9, 17.915, 17.935, 17.9675, , 17.965, 17.97, 17.98, 17.9875, 17.9875, 18.0025, , 18.05, 18.045, 18.0975, 18.11, 18.1275, 18.16, ];
+                dataPromedioDiario.forEach((value, index) => {
+                    if (value !== null) {
+                        dataPromedioDiario[index] = Math.round(value * 100) / 100;
+                    }
+                });
+
+                $(function() {
+                    $('#container').highcharts({
+                        title: {
+                            text: 'ESTACI\u00D3N: AMAZONAS'
+                        },
+                        subtitle: {
+                            text: "Dep.: LORETO Prov.: MAYNAS Dist.: BELEN<br>Lat.: 3°46'.58'' S Long.: 73°15'11.07'' W Alt.: 86 msnm.<br>Tipo: Convencional - Hidrol\u00F3gica<br>C\u00F3digo: 240503"
+                        },
+                        credits: {
+                            enabled: false
+                        },
+                        xAxis: {
+                            categories: ['2026-01-29','2026-01-30','2026-01-31','2026-02-01','2026-02-02','2026-02-03','2026-02-04','2026-02-05','2026-02-06','2026-02-07','2026-02-08','2026-02-09','2026-02-10','2026-02-11','2026-02-12','2026-02-13','2026-02-14','2026-02-15','2026-02-16','2026-02-17','2026-02-18','2026-02-19','2026-02-20','2026-02-21','2026-02-22','2026-02-23','2026-02-24','2026-02-25','2026-02-26','2026-02-27','2026-02-28',]
+                        },
+                        yAxis: {
+                            title: {
+                                text: 'Nivel promedio diario (m)'
+                            },
+                            plotLines: [{
+                                value: 0,
+                                width: 1,
+                                color: '#808080'
+                            }]
+                        },
+                        tooltip: {
+                            valueSuffix: ' m'
+                        },
+                        series: [{
+                            name: 'Nivel promedio diario (m)',
+                            data: dataPromedioDiario
+                        }]
+                    });
+                });
+            </script>
+            <script src="../../../../public/lib/highcharts/highcharts-4.1.7.js"></script>
+</head>
+
+
+<!-- EMPIEZA RENDERIZADO -->
+
+<body>
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-12">
+                <ul class="nav nav-tabs" id="tab" role="tablist">
+                    <li class="nav-item">
+                        <a class="nav-link" id="grafico-tab" data-toggle="tab" href="#grafico" role="tab" aria-selected="false">Gráfico</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" id="tabla-tab" data-toggle="tab" href="#tabla" role="tab" aria-selected="true">Tabla</a>
+                    </li>
+                </ul>
+                <div class="tab-content" id="tabContent">
+                    <div class="tab-pane fade" id="grafico" role="tabpanel">
+                        <div id="container" style="min-width: 300px; height: 300px; margin: 0 auto;" data-highcharts-chart="0"><div class="highcharts-container" id="highcharts-0" style="position: relative; overflow: hidden; width: 770px; height: 300px; text-align: left; line-height: normal; z-index: 0; -webkit-tap-highlight-color: rgba(0, 0, 0, 0);"><svg version="1.1" style="font-family:&quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Helvetica, sans-serif;font-size:12px;" xmlns="http://www.w3.org/2000/svg" width="770" height="300"><desc>Created with Highcharts 4.1.7</desc><defs><clipPath id="highcharts-1"><rect x="0" y="0" width="684" height="76"></rect></clipPath></defs><rect x="0" y="0" width="770" height="300" strokeWidth="0" fill="#FFFFFF" class=" highcharts-background"></rect><g class="highcharts-grid" zIndex="1"></g><g class="highcharts-grid" zIndex="1"><path fill="none" d="M 76 177.5 L 760 177.5" stroke="#D8D8D8" stroke-width="1" zIndex="1" opacity="1"></path><path fill="none" d="M 76 152.5 L 760 152.5" stroke="#D8D8D8" stroke-width="1" zIndex="1" opacity="1"></path><path fill="none" d="M 76 126.5 L 760 126.5" stroke="#D8D8D8" stroke-width="1" zIndex="1" opacity="1"></path><path fill="none" d="M 76 100.5 L 760 100.5" stroke="#D8D8D8" stroke-width="1" zIndex="1" opacity="1"></path></g><g class="highcharts-axis" zIndex="2"><path fill="none" d="M 100.5 177 L 100.5 187" stroke="#C0D0E0" stroke-width="1" opacity="1"></path><path fill="none" d="M 126.5 177 L 126.5 187" stroke="#C0D0E0" stroke-width="1" opacity="1"></path><path fill="none" d="M 151.5 177 L 151.5 187" stroke="#C0D0E0" stroke-width="1" opacity="1"></path><path fill="none" d="M 176.5 177 L 176.5 187" stroke="#C0D0E0" stroke-width="1" opacity="1"></path><path fill="none" d="M 202.5 177 L 202.5 187" stroke="#C0D0E0" stroke-width="1" opacity="1"></path><path fill="none" d="M 227.5 177 L 227.5 187" stroke="#C0D0E0" stroke-width="1" opacity="1"></path><path fill="none" d="M 252.5 177 L 252.5 187" stroke="#C0D0E0" stroke-width="1" opacity="1"></path><path fill="none" d="M 278.5 177 L 278.5 187" stroke="#C0D0E0" stroke-width="1" opacity="1"></path><path fill="none" d="M 303.5 177 L 303.5 187" stroke="#C0D0E0" stroke-width="1" opacity="1"></path><path fill="none" d="M 328.5 177 L 328.5 187" stroke="#C0D0E0" stroke-width="1" opacity="1"></path><path fill="none" d="M 354.5 177 L 354.5 187" stroke="#C0D0E0" stroke-width="1" opacity="1"></path><path fill="none" d="M 379.5 177 L 379.5 187" stroke="#C0D0E0" stroke-width="1" opacity="1"></path><path fill="none" d="M 404.5 177 L 404.5 187" stroke="#C0D0E0" stroke-width="1" opacity="1"></path><path fill="none" d="M 430.5 177 L 430.5 187" stroke="#C0D0E0" stroke-width="1" opacity="1"></path><path fill="none" d="M 455.5 177 L 455.5 187" stroke="#C0D0E0" stroke-width="1" opacity="1"></path><path fill="none" d="M 480.5 177 L 480.5 187" stroke="#C0D0E0" stroke-width="1" opacity="1"></path><path fill="none" d="M 506.5 177 L 506.5 187" stroke="#C0D0E0" stroke-width="1" opacity="1"></path><path fill="none" d="M 531.5 177 L 531.5 187" stroke="#C0D0E0" stroke-width="1" opacity="1"></path><path fill="none" d="M 556.5 177 L 556.5 187" stroke="#C0D0E0" stroke-width="1" opacity="1"></path><path fill="none" d="M 582.5 177 L 582.5 187" stroke="#C0D0E0" stroke-width="1" opacity="1"></path><path fill="none" d="M 607.5 177 L 607.5 187" stroke="#C0D0E0" stroke-width="1" opacity="1"></path><path fill="none" d="M 632.5 177 L 632.5 187" stroke="#C0D0E0" stroke-width="1" opacity="1"></path><path fill="none" d="M 658.5 177 L 658.5 187" stroke="#C0D0E0" stroke-width="1" opacity="1"></path><path fill="none" d="M 683.5 177 L 683.5 187" stroke="#C0D0E0" stroke-width="1" opacity="1"></path><path fill="none" d="M 708.5 177 L 708.5 187" stroke="#C0D0E0" stroke-width="1" opacity="1"></path><path fill="none" d="M 734.5 177 L 734.5 187" stroke="#C0D0E0" stroke-width="1" opacity="1"></path><path fill="none" d="M 759.5 177 L 759.5 187" stroke="#C0D0E0" stroke-width="1" opacity="1"></path><path fill="none" d="M 75.5 177 L 75.5 187" stroke="#C0D0E0" stroke-width="1" opacity="1"></path><path fill="none" d="M 76 177.5 L 760 177.5" stroke="#C0D0E0" stroke-width="1" zIndex="7" visibility="visible"></path></g><g class="highcharts-axis" zIndex="2"><text x="26.649999618530273" zIndex="7" text-anchor="middle" transform="translate(0,0) rotate(270 26.649999618530273 139)" class=" highcharts-yaxis-title" style="color:#707070;fill:#707070;" visibility="visible" y="139"><tspan>Nivel promedio diario (m)</tspan></text></g><g class="highcharts-series-group" zIndex="3"><path fill="rgba(124,181,236,0.25)" d="M 0 0"></path><g class="highcharts-series" visibility="visible" zIndex="0.1" transform="translate(76,101) scale(1 1)" clip-path="url(#highcharts-1)"><path fill="none" d="M 12.666666666666666 50.66666666666667 L 38 47.11999999999999 L 63.33333333333333 45.59999999999993 L 63.33333333333333 45.59999999999993 L 88.66666666666667 42.559999999999995 L 114 41.039999999999935 L 139.33333333333331 40.533333333333374 L 164.66666666666666 37.493333333333254 L 189.99999999999997 33.44000000000001 L 215.33333333333331 34.45333333333332 L 215.33333333333331 34.45333333333332 L 240.66666666666666 30.400000000000077 L 266 30.906666666666638 L 291.3333333333333 30.400000000000077 L 316.6666666666667 29.386666666666585 L 342 28.880000000000017 L 367.3333333333333 26.853333333333396 L 367.3333333333333 26.853333333333396 L 392.6666666666667 26.853333333333396 L 418 26.853333333333396 L 443.3333333333333 26.34666666666665 L 468.6666666666667 25.84000000000008 L 494 25.84000000000008 L 519.3333333333333 25.333333333333336 L 519.3333333333333 25.333333333333336 L 544.6666666666666 22.79999999999997 L 569.9999999999999 22.79999999999997 L 595.3333333333333 20.266666666666595 L 620.6666666666666 19.760000000000034 L 645.9999999999999 18.74666666666672 L 671.3333333333333 17.22666666666666" stroke="#7cb5ec" stroke-width="2" zIndex="1" stroke-linejoin="round" stroke-linecap="round"></path><path fill="none" d="M 2.666666666666666 50.66666666666667 L 12.666666666666666 50.66666666666667 L 38 47.11999999999999 L 63.33333333333333 45.59999999999993 L 63.33333333333333 45.59999999999993 L 88.66666666666667 42.559999999999995 L 114 41.039999999999935 L 139.33333333333331 40.533333333333374 L 164.66666666666666 37.493333333333254 L 189.99999999999997 33.44000000000001 L 215.33333333333331 34.45333333333332 L 215.33333333333331 34.45333333333332 L 240.66666666666666 30.400000000000077 L 266 30.906666666666638 L 291.3333333333333 30.400000000000077 L 316.6666666666667 29.386666666666585 L 342 28.880000000000017 L 367.3333333333333 26.853333333333396 L 367.3333333333333 26.853333333333396 L 392.6666666666667 26.853333333333396 L 418 26.853333333333396 L 443.3333333333333 26.34666666666665 L 468.6666666666667 25.84000000000008 L 494 25.84000000000008 L 519.3333333333333 25.333333333333336 L 519.3333333333333 25.333333333333336 L 544.6666666666666 22.79999999999997 L 569.9999999999999 22.79999999999997 L 595.3333333333333 20.266666666666595 L 620.6666666666666 19.760000000000034 L 645.9999999999999 18.74666666666672 L 671.3333333333333 17.22666666666666 L 681.3333333333333 17.22666666666666" stroke-linejoin="round" visibility="visible" stroke="rgba(192,192,192,0.0001)" stroke-width="22" zIndex="2" class=" highcharts-tracker" style=""></path></g><g class="highcharts-markers highcharts-tracker" visibility="visible" zIndex="0.1" transform="translate(76,101) scale(1 1)" clip-path="url(#highcharts-2)" style=""><path fill="#7cb5ec" d="M 63.33333333333333 39.59999999999993 C 71.32533333333333 39.59999999999993 71.32533333333333 51.59999999999993 63.33333333333333 51.59999999999993 C 55.34133333333333 51.59999999999993 55.34133333333333 39.59999999999993 63.33333333333333 39.59999999999993 Z" stroke="#FFFFFF" stroke-width="1" visibility="hidden"></path></g></g><text x="385" text-anchor="middle" class="highcharts-title" zIndex="4" style="color:#333333;font-size:18px;fill:#333333;width:706px;" y="24"><tspan>ESTACIÓN: AMAZONAS</tspan></text><text x="385" text-anchor="middle" class="highcharts-subtitle" zIndex="4" style="color:#555555;fill:#555555;width:706px;" y="41"><tspan>Dep.: LORETO Prov.: MAYNAS Dist.: BELEN</tspan><tspan x="385" dy="14">Lat.: 3°46'.58'' S Long.: 73°15'11.07'' W Alt.: 86 msnm.</tspan><tspan x="385" dy="14">Tipo: Convencional - Hidrológica</tspan><tspan x="385" dy="14">Código: 240503</tspan></text><g class="highcharts-legend" zIndex="7" transform="translate(298,257)"><g zIndex="1"><g><g class="highcharts-legend-item" zIndex="1" transform="translate(8,3)"><path fill="none" d="M 0 11 L 16 11" stroke="#7cb5ec" stroke-width="2"></path><path fill="#7cb5ec" d="M 8 7 C 13.328 7 13.328 15 8 15 C 2.6719999999999997 15 2.6719999999999997 7 8 7 Z"></path><text x="21" style="color:#333333;font-size:12px;font-weight:bold;cursor:pointer;fill:#333333;" text-anchor="start" zIndex="2" y="15"><tspan>Nivel promedio diario (m)</tspan></text></g></g></g></g><g class="highcharts-axis-labels highcharts-xaxis-labels" zIndex="7"><text x="91.25939153101733" style="color:#606060;cursor:default;font-size:11px;fill:#606060;width:300px;text-overflow:ellipsis;" text-anchor="end" transform="translate(0,0) rotate(-45 91.25939153101733 193)" y="193" opacity="1"><tspan>2026-01-29</tspan></text><text x="116.59272486435067" style="color:#606060;cursor:default;font-size:11px;fill:#606060;width:300px;text-overflow:ellipsis;" text-anchor="end" transform="translate(0,0) rotate(-45 116.59272486435067 193)" y="193" opacity="1"><tspan>2026-01-30</tspan></text><text x="141.92605819768403" style="color:#606060;cursor:default;font-size:11px;fill:#606060;width:300px;text-overflow:ellipsis;" text-anchor="end" transform="translate(0,0) rotate(-45 141.92605819768403 193)" y="193" opacity="1"><tspan>2026-01-31</tspan></text><text x="167.25939153101734" style="color:#606060;cursor:default;font-size:11px;fill:#606060;width:300px;text-overflow:ellipsis;" text-anchor="end" transform="translate(0,0) rotate(-45 167.25939153101734 193)" y="193" opacity="1"><tspan>2026-02-01</tspan></text><text x="192.5927248643507" style="color:#606060;cursor:default;font-size:11px;fill:#606060;width:300px;text-overflow:ellipsis;" text-anchor="end" transform="translate(0,0) rotate(-45 192.5927248643507 193)" y="193" opacity="1"><tspan>2026-02-02</tspan></text><text x="217.926058197684" style="color:#606060;cursor:default;font-size:11px;fill:#606060;width:300px;text-overflow:ellipsis;" text-anchor="end" transform="translate(0,0) rotate(-45 217.926058197684 193)" y="193" opacity="1"><tspan>2026-02-03</tspan></text><text x="243.25939153101734" style="color:#606060;cursor:default;font-size:11px;fill:#606060;width:300px;text-overflow:ellipsis;" text-anchor="end" transform="translate(0,0) rotate(-45 243.25939153101734 193)" y="193" opacity="1"><tspan>2026-02-04</tspan></text><text x="268.5927248643506" style="color:#606060;cursor:default;font-size:11px;fill:#606060;width:300px;text-overflow:ellipsis;" text-anchor="end" transform="translate(0,0) rotate(-45 268.5927248643506 193)" y="193" opacity="1"><tspan>2026-02-05</tspan></text><text x="293.926058197684" style="color:#606060;cursor:default;font-size:11px;fill:#606060;width:300px;text-overflow:ellipsis;" text-anchor="end" transform="translate(0,0) rotate(-45 293.926058197684 193)" y="193" opacity="1"><tspan>2026-02-06</tspan></text><text x="319.2593915310173" style="color:#606060;cursor:default;font-size:11px;fill:#606060;width:300px;text-overflow:ellipsis;" text-anchor="end" transform="translate(0,0) rotate(-45 319.2593915310173 193)" y="193" opacity="1"><tspan>2026-02-07</tspan></text><text x="344.59272486435066" style="color:#606060;cursor:default;font-size:11px;fill:#606060;width:300px;text-overflow:ellipsis;" text-anchor="end" transform="translate(0,0) rotate(-45 344.59272486435066 193)" y="193" opacity="1"><tspan>2026-02-08</tspan></text><text x="369.926058197684" style="color:#606060;cursor:default;font-size:11px;fill:#606060;width:300px;text-overflow:ellipsis;" text-anchor="end" transform="translate(0,0) rotate(-45 369.926058197684 193)" y="193" opacity="1"><tspan>2026-02-09</tspan></text><text x="395.2593915310173" style="color:#606060;cursor:default;font-size:11px;fill:#606060;width:300px;text-overflow:ellipsis;" text-anchor="end" transform="translate(0,0) rotate(-45 395.2593915310173 193)" y="193" opacity="1"><tspan>2026-02-10</tspan></text><text x="420.59272486435066" style="color:#606060;cursor:default;font-size:11px;fill:#606060;width:300px;text-overflow:ellipsis;" text-anchor="end" transform="translate(0,0) rotate(-45 420.59272486435066 193)" y="193" opacity="1"><tspan>2026-02-11</tspan></text><text x="445.926058197684" style="color:#606060;cursor:default;font-size:11px;fill:#606060;width:300px;text-overflow:ellipsis;" text-anchor="end" transform="translate(0,0) rotate(-45 445.926058197684 193)" y="193" opacity="1"><tspan>2026-02-12</tspan></text><text x="471.2593915310173" style="color:#606060;cursor:default;font-size:11px;fill:#606060;width:300px;text-overflow:ellipsis;" text-anchor="end" transform="translate(0,0) rotate(-45 471.2593915310173 193)" y="193" opacity="1"><tspan>2026-02-13</tspan></text><text x="496.59272486435066" style="color:#606060;cursor:default;font-size:11px;fill:#606060;width:300px;text-overflow:ellipsis;" text-anchor="end" transform="translate(0,0) rotate(-45 496.59272486435066 193)" y="193" opacity="1"><tspan>2026-02-14</tspan></text><text x="521.926058197684" style="color:#606060;cursor:default;font-size:11px;fill:#606060;width:300px;text-overflow:ellipsis;" text-anchor="end" transform="translate(0,0) rotate(-45 521.926058197684 193)" y="193" opacity="1"><tspan>2026-02-15</tspan></text><text x="547.2593915310173" style="color:#606060;cursor:default;font-size:11px;fill:#606060;width:300px;text-overflow:ellipsis;" text-anchor="end" transform="translate(0,0) rotate(-45 547.2593915310173 193)" y="193" opacity="1"><tspan>2026-02-16</tspan></text><text x="572.5927248643508" style="color:#606060;cursor:default;font-size:11px;fill:#606060;width:300px;text-overflow:ellipsis;" text-anchor="end" transform="translate(0,0) rotate(-45 572.5927248643508 193)" y="193" opacity="1"><tspan>2026-02-17</tspan></text><text x="597.9260581976839" style="color:#606060;cursor:default;font-size:11px;fill:#606060;width:300px;text-overflow:ellipsis;" text-anchor="end" transform="translate(0,0) rotate(-45 597.9260581976839 193)" y="193" opacity="1"><tspan>2026-02-18</tspan></text><text x="623.2593915310173" style="color:#606060;cursor:default;font-size:11px;fill:#606060;width:300px;text-overflow:ellipsis;" text-anchor="end" transform="translate(0,0) rotate(-45 623.2593915310173 193)" y="193" opacity="1"><tspan>2026-02-19</tspan></text><text x="648.5927248643507" style="color:#606060;cursor:default;font-size:11px;fill:#606060;width:300px;text-overflow:ellipsis;" text-anchor="end" transform="translate(0,0) rotate(-45 648.5927248643507 193)" y="193" opacity="1"><tspan>2026-02-20</tspan></text><text x="673.9260581976839" style="color:#606060;cursor:default;font-size:11px;fill:#606060;width:300px;text-overflow:ellipsis;" text-anchor="end" transform="translate(0,0) rotate(-45 673.9260581976839 193)" y="193" opacity="1"><tspan>2026-02-21</tspan></text><text x="699.2593915310173" style="color:#606060;cursor:default;font-size:11px;fill:#606060;width:300px;text-overflow:ellipsis;" text-anchor="end" transform="translate(0,0) rotate(-45 699.2593915310173 193)" y="193" opacity="1"><tspan>2026-02-22</tspan></text><text x="724.5927248643507" style="color:#606060;cursor:default;font-size:11px;fill:#606060;width:300px;text-overflow:ellipsis;" text-anchor="end" transform="translate(0,0) rotate(-45 724.5927248643507 193)" y="193" opacity="1"><tspan>2026-02-23</tspan></text><text x="749.9260581976839" style="color:#606060;cursor:default;font-size:11px;fill:#606060;width:300px;text-overflow:ellipsis;" text-anchor="end" transform="translate(0,0) rotate(-45 749.9260581976839 193)" y="193" opacity="1"><tspan>2026-02-24</tspan></text></g><g class="highcharts-axis-labels highcharts-yaxis-labels" zIndex="7"><text x="61" style="color:#606060;cursor:default;font-size:11px;fill:#606060;width:244px;text-overflow:ellipsis;" text-anchor="end" transform="translate(0,0)" y="180" opacity="1"><tspan>17</tspan></text><text x="61" style="color:#606060;cursor:default;font-size:11px;fill:#606060;width:244px;text-overflow:ellipsis;" text-anchor="end" transform="translate(0,0)" y="154" opacity="1"><tspan>17.5</tspan></text><text x="61" style="color:#606060;cursor:default;font-size:11px;fill:#606060;width:244px;text-overflow:ellipsis;" text-anchor="end" transform="translate(0,0)" y="129" opacity="1"><tspan>18</tspan></text><text x="61" style="color:#606060;cursor:default;font-size:11px;fill:#606060;width:244px;text-overflow:ellipsis;" text-anchor="end" transform="translate(0,0)" y="104" opacity="1"><tspan>18.5</tspan></text></g><g class="highcharts-tooltip" zIndex="8" style="cursor:default;padding:0;white-space:nowrap;" transform="translate(34,-9999)" opacity="0" visibility="visible"><path fill="none" d="M 3.5 0.5 L 207.5 0.5 C 210.5 0.5 210.5 0.5 210.5 3.5 L 210.5 44.5 C 210.5 47.5 210.5 47.5 207.5 47.5 L 110.5 47.5 104.5 53.5 98.5 47.5 3.5 47.5 C 0.5 47.5 0.5 47.5 0.5 44.5 L 0.5 3.5 C 0.5 0.5 0.5 0.5 3.5 0.5" isShadow="true" stroke="black" stroke-opacity="0.049999999999999996" stroke-width="5" transform="translate(1, 1)" width="210" height="47"></path><path fill="none" d="M 3.5 0.5 L 207.5 0.5 C 210.5 0.5 210.5 0.5 210.5 3.5 L 210.5 44.5 C 210.5 47.5 210.5 47.5 207.5 47.5 L 110.5 47.5 104.5 53.5 98.5 47.5 3.5 47.5 C 0.5 47.5 0.5 47.5 0.5 44.5 L 0.5 3.5 C 0.5 0.5 0.5 0.5 3.5 0.5" isShadow="true" stroke="black" stroke-opacity="0.09999999999999999" stroke-width="3" transform="translate(1, 1)" width="210" height="47"></path><path fill="none" d="M 3.5 0.5 L 207.5 0.5 C 210.5 0.5 210.5 0.5 210.5 3.5 L 210.5 44.5 C 210.5 47.5 210.5 47.5 207.5 47.5 L 110.5 47.5 104.5 53.5 98.5 47.5 3.5 47.5 C 0.5 47.5 0.5 47.5 0.5 44.5 L 0.5 3.5 C 0.5 0.5 0.5 0.5 3.5 0.5" isShadow="true" stroke="black" stroke-opacity="0.15" stroke-width="1" transform="translate(1, 1)" width="210" height="47"></path><path fill="rgba(249, 249, 249, .85)" d="M 3.5 0.5 L 207.5 0.5 C 210.5 0.5 210.5 0.5 210.5 3.5 L 210.5 44.5 C 210.5 47.5 210.5 47.5 207.5 47.5 L 110.5 47.5 104.5 53.5 98.5 47.5 3.5 47.5 C 0.5 47.5 0.5 47.5 0.5 44.5 L 0.5 3.5 C 0.5 0.5 0.5 0.5 3.5 0.5" stroke="#7cb5ec" stroke-width="1"></path><text x="8" zIndex="1" style="font-size:12px;color:#333333;fill:#333333;" y="20"><tspan style="font-size: 10px">2026-01-31</tspan><tspan style="fill:#7cb5ec" x="8" dy="14">●</tspan><tspan dx="0"> Nivel promedio diario (m): </tspan><tspan style="font-weight:bold" dx="0">17.6 m</tspan></text></g></svg></div></div>
+                    </div>
+
+                    <div class="tab-pane fade active show" id="tabla" role="tabpanel">
+                        <div id="captcha-section" style="display: none;">
+                            <div class="alert alert-info mt-3" role="alert">
+                                Por favor, verifica que no eres un robot para continuar.
+                            </div>
+                            <div class="cf-turnstile" data-sitekey="0x4AAAAAAB2uOxvM6ouZ9Hqw" data-theme="light" data-size="normal" data-callback="onCaptchaSuccess">
+                            <div><input type="hidden" name="cf-turnstile-response" id="cf-chl-widget-zcdye_response" value="1.VfVRxswvJLwBWas-4eBYOGI_RsI78a7wZb-xlMB1NaE_355YS8cFaY_zqVgZPc6AiZ-djytnp7hjsiwSk07g7xQ-pf6QAkYCXlboSiP5w9yhXtMP-RKcPpZcm-FwVo-3RrGwGIug0PP7KvokOHiH5dBs8gTUpsSZF_kNxIILyAZqAHipwvhGh3x-LJZ5GedYr_97qK7eZxMmeeVxmQAXIsLhmbPWvmALhLbnA2Z3Cc5LBAIWlNLZDtQn3P0YFCFbZHHOUq1GjSxPjDgKVyX5JbUwT5kXUuuY6_06V1EE7eSSI9FxKp35ZaWo4y5BlbvEADu-nO0A9_0H26gvUlIxPck5Zj6DeJ-FJtT9dEVuw7HDKU-XhkDTE0qjPpy7pC7bE3Yr4MERdSEB97njSWNWiKnxXOzyQBG2sIViFMCMdDaBjIwKNZ8uYMCeRR5wyDhV0YL3m_J72avtyFUwQuq7Yw.44_V-gNKzaZkxIiAQYJNUg.d983c514f788b833008746e209f3559fa1fc7f88183940ab61c779c0f05d2e9a"></div></div>
+                        </div>
+
+                        <div id="data-section" style="">
+                            <form name="frmData" id="frmData" method="post" action="__dt_est_tp_0s3n@mH1.php" target="contenedor">
+                                <table width="750" border="0" class="body01" bordercolor="#999999" cellpadding="1" cellspacing="1" align="center">
+                                    <tbody><tr>
+                                        <td colspan="7" height="5"></td>
+                                    </tr>
+                                    <tr aling="center" bgcolor="#003366">
+                                        <td colspan="7" bgcolor="#666666">
+                                            <div align="center">
+                                                <b>
+                                                    <font color="#F4F4F4">Estación
+                                                        : AMAZONAS                                                    </font>
+                                                </b>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr aling="center">
+                                        <td>
+                                            <div align="right">Departamento&nbsp;:&nbsp;</div>
+                                        </td>
+                                        <td>LORETO</td>
+                                        <td>
+                                            <div align="right">Provincia&nbsp;:&nbsp;</div>
+                                        </td>
+                                        <td> MAYNAS</td>
+                                        <td>
+                                            <div align="right">Distrito&nbsp;:&nbsp;</div>
+                                        </td>
+                                        <td> BELEN</td>
+                                        <td>
+                                            <div align="center">
+                                                Ir : <select name="CBOFiltro" id="CBOFiltro" class="dire" onchange="javascript:submit()"><option value="202308" selected="">2023-08</option>
+<option value="202309" selected="">2023-09</option>
+<option value="202310" selected="">2023-10</option>
+<option value="202311" selected="">2023-11</option>
+<option value="202312" selected="">2023-12</option>
+<option value="202404" selected="">2024-04</option>
+<option value="202405" selected="">2024-05</option>
+<option value="202406" selected="">2024-06</option>
+<option value="202407" selected="">2024-07</option>
+<option value="202408" selected="">2024-08</option>
+<option value="202409" selected="">2024-09</option>
+<option value="202410" selected="">2024-10</option>
+<option value="202411" selected="">2024-11</option>
+<option value="202412" selected="">2024-12</option>
+<option value="202501" selected="">2025-01</option>
+<option value="202502" selected="">2025-02</option>
+<option value="202503" selected="">2025-03</option>
+<option value="202505" selected="">2025-05</option>
+<option value="202506" selected="">2025-06</option>
+<option value="202507" selected="">2025-07</option>
+<option value="202508" selected="">2025-08</option>
+<option value="202509" selected="">2025-09</option>
+<option value="202510" selected="">2025-10</option>
+<option value="202511" selected="">2025-11</option>
+<option value="202512" selected="">2025-12</option>
+<option value="202601" selected="">2026-01</option>
+<option value="202602" selected="">2026-02</option>
+</select>                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr aling="center">
+                                        <td>
+                                            <div align="right">Latitud&nbsp;:&nbsp;</div>
+                                        </td>
+                                        <td>3°46'.58'' S </td>
+                                        <td>
+                                            <div align="right">Longitud&nbsp;:&nbsp;</div>
+                                        </td>
+                                        <td>73°15'11.07'' W </td>
+                                        <td>
+                                            <div align="right">Altitud&nbsp;:&nbsp;</div>
+                                        </td>
+                                        <td>86 msnm.</td>
+
+                                    </tr>
+                                    <tr aling="center">
+                                        <td>
+                                            <div align="right">Tipo&nbsp;:&nbsp;</div>
+                                        </td>
+                                        <td>Convencional - Hidrológica</td>
+                                        <td>
+                                            <div align="right">Codigo&nbsp;:&nbsp;</div>
+                                        </td>
+                                        <td>240503</td>
+                                        <td>
+                                            <input type="hidden" name="cf-turnstile-response" id="cf-turnstile-response" value="1.VfVRxswvJLwBWas-4eBYOGI_RsI78a7wZb-xlMB1NaE_355YS8cFaY_zqVgZPc6AiZ-djytnp7hjsiwSk07g7xQ-pf6QAkYCXlboSiP5w9yhXtMP-RKcPpZcm-FwVo-3RrGwGIug0PP7KvokOHiH5dBs8gTUpsSZF_kNxIILyAZqAHipwvhGh3x-LJZ5GedYr_97qK7eZxMmeeVxmQAXIsLhmbPWvmALhLbnA2Z3Cc5LBAIWlNLZDtQn3P0YFCFbZHHOUq1GjSxPjDgKVyX5JbUwT5kXUuuY6_06V1EE7eSSI9FxKp35ZaWo4y5BlbvEADu-nO0A9_0H26gvUlIxPck5Zj6DeJ-FJtT9dEVuw7HDKU-XhkDTE0qjPpy7pC7bE3Yr4MERdSEB97njSWNWiKnxXOzyQBG2sIViFMCMdDaBjIwKNZ8uYMCeRR5wyDhV0YL3m_J72avtyFUwQuq7Yw.44_V-gNKzaZkxIiAQYJNUg.d983c514f788b833008746e209f3559fa1fc7f88183940ab61c779c0f05d2e9a">
+                                            <input name="estaciones" id="estaciones" type="hidden" value="240503">
+                                            <input name="t_e" id="t_e" type="hidden" value="H">
+                                            <input name="estado" id="estado" type="hidden" value="DIFERIDO">
+                                            <input name="cod_old" id="cod_old" type="hidden" value="240503">
+                                            <input name="cate_esta" id="cate_esta" type="hidden" value="HLM">
+                                            <input name="soloAlt" id="soloAlt" type="hidden" value="86">
+                                        </td>
+
+                                    </tr>
+                                </tbody></table>
+                                <table width="450" align="center">
+                                    <tbody><tr>
+                                        <td>
+                                            <div id="frame">
+                                                <iframe id="contenedor" name="contenedor" width="750" marginwidth="0" height="900" marginheight="0" scrolling="YES" align="center" frameborder="0">
+                                                </iframe>
+                                            </div>
+                                        </td>
+                                    </tr><tr>
+                                </tr></tbody></table>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async="" defer=""></script>
+    <script>
+        function onCaptchaSuccess(token) {
+            document.getElementById("cf-turnstile-response").value = token;
+
+            $('#captcha-section').hide();
+            $('#data-section').show();
+
+            document.getElementById("frmData").submit();
+        }
+
+        function loadStationData(token) {
+            var iframe = document.getElementById("contenedor");
+
+            var form = document.createElement("form");
+            form.setAttribute("method", "post");
+            form.setAttribute("action", "__dt_est_tp_0s3n@mH1.php");
+
+            var inputToken = document.createElement("input");
+            inputToken.setAttribute("type", "hidden");
+            inputToken.setAttribute("name", "cf-turnstile-response");
+            inputToken.setAttribute("value", token);
+            form.appendChild(inputToken);
+
+            var input1 = document.createElement("input");
+            input1.setAttribute("type", "text");
+            input1.setAttribute("name", "estaciones");
+            input1.setAttribute("value", '240503');
+            form.appendChild(input1);
+
+            var input2 = document.createElement("input");
+            input2.setAttribute("type", "text");
+            input2.setAttribute("name", "CBOFiltro");
+            input2.setAttribute("value", '202602');
+            form.appendChild(input2);
+
+            var input3 = document.createElement("input");
+            input3.setAttribute("type", "text");
+            input3.setAttribute("name", "t_e");
+            input3.setAttribute("value", 'H');
+            form.appendChild(input3);
+
+            var input4 = document.createElement("input");
+            input4.setAttribute("type", "text");
+            input4.setAttribute("name", "estado");
+            input4.setAttribute("value", 'DIFERIDO');
+            form.appendChild(input4);
+
+            var input5 = document.createElement("input");
+            input5.setAttribute("type", "text");
+            input5.setAttribute("name", "cod_old");
+            input5.setAttribute("value", '240503');
+            form.appendChild(input5);
+
+            var input6 = document.createElement("input");
+            input6.setAttribute("type", "text");
+            input6.setAttribute("name", "cod_old");
+            input6.setAttribute("value", 'HLM');
+            form.appendChild(input6);
+
+            var input7 = document.createElement("input");
+            input7.setAttribute("type", "text");
+            input7.setAttribute("name", "alt");
+            input7.setAttribute("value", '86');
+            form.appendChild(input7);
+
+            iframe.contentDocument.body.appendChild(form);
+            form.submit();
+        }
+    </script>
+
+
+</body></html>

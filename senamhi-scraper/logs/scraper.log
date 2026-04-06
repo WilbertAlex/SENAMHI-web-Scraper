@@ -1,0 +1,2162 @@
+2026-04-05 15:58:47,146 | INFO | ====== WebDriver manager ======
+2026-04-05 15:58:48,471 | INFO | Get LATEST chromedriver version for google-chrome
+2026-04-05 15:58:48,571 | INFO | Get LATEST chromedriver version for google-chrome
+2026-04-05 15:58:48,637 | INFO | Driver [C:\Users\Wilbert_k\.wdm\drivers\chromedriver\win64\146.0.7680.165\chromedriver-win32/chromedriver.exe] found in cache
+2026-04-05 16:01:19,676 | INFO | ====== WebDriver manager ======
+2026-04-05 16:01:20,867 | INFO | Get LATEST chromedriver version for google-chrome
+2026-04-05 16:01:21,011 | INFO | Get LATEST chromedriver version for google-chrome
+2026-04-05 16:01:21,087 | INFO | Driver [C:\Users\Wilbert_k\.wdm\drivers\chromedriver\win64\146.0.7680.165\chromedriver-win32/chromedriver.exe] found in cache
+2026-04-05 16:01:58,519 | INFO | ✅ Cambiado al iframe interno (map_red_graf.php)
+2026-04-05 16:07:30,062 | INFO | Meses a extraer: ['202301', '202302', '202303', '202304', '202305', '202306', '202307', '202308', '202309', '202310', '202311', '202312']
+2026-04-05 16:07:30,066 | INFO | ====== WebDriver manager ======
+2026-04-05 16:07:31,580 | INFO | Get LATEST chromedriver version for google-chrome
+2026-04-05 16:07:31,739 | INFO | Get LATEST chromedriver version for google-chrome
+2026-04-05 16:07:31,804 | INFO | Driver [C:\Users\Wilbert_k\.wdm\drivers\chromedriver\win64\146.0.7680.165\chromedriver-win32/chromedriver.exe] found in cache
+2026-04-05 16:07:58,926 | INFO | Estaciones en mapa: 66
+2026-04-05 16:07:58,926 | INFO | 
+[1/66] Procesando: Amazonas HID HLM
+2026-04-05 16:08:18,581 | ERROR |   Error procesando Amazonas HID HLM: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x42cdf3+10b03]
+	chromedriver!GetHandleVerifier [0x42cf24+10c34]
+	chromedriver!(No symbol) [0x212120]
+	chromedriver!(No symbol) [0x25abca]
+	chromedriver!(No symbol) [0x25ae6b]
+	chromedriver!(No symbol) [0x29d0b2]
+	chromedriver!(No symbol) [0x27db54]
+	chromedriver!(No symbol) [0x29a9a5]
+	chromedriver!(No symbol) [0x27d8a6]
+	chromedriver!(No symbol) [0x250229]
+	chromedriver!(No symbol) [0x250fe4]
+	chromedriver!GetHandleVerifier [0x6948b9+2785c9]
+	chromedriver!GetHandleVerifier [0x68feb5+273bc5]
+	chromedriver!GetHandleVerifier [0x6ae06b+291d7b]
+	chromedriver!GetHandleVerifier [0x445cc8+299d8]
+	chromedriver!GetHandleVerifier [0x44d9fd+3170d]
+	chromedriver!GetHandleVerifier [0x4358c8+195d8]
+	chromedriver!GetHandleVerifier [0x435a92+197a2]
+	chromedriver!GetHandleVerifier [0x41ee9a+2baa]
+	KERNEL32!BaseThreadInitThunk [0x75035d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7707d81b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7707d7a1+231]
+Traceback (most recent call last):
+  File "c:\Users\Wilbert_k\Downloads\senamhi-scraper-ultimo\main.py", line 402, in main
+    iframe_popup = WebDriverWait(driver, 10).until(
+        EC.presence_of_element_located((By.TAG_NAME, "iframe"))
+    )
+  File "C:\Users\Wilbert_k\AppData\Roaming\Python\Python313\site-packages\selenium\webdriver\support\wait.py", line 121, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x42cdf3+10b03]
+	chromedriver!GetHandleVerifier [0x42cf24+10c34]
+	chromedriver!(No symbol) [0x212120]
+	chromedriver!(No symbol) [0x25abca]
+	chromedriver!(No symbol) [0x25ae6b]
+	chromedriver!(No symbol) [0x29d0b2]
+	chromedriver!(No symbol) [0x27db54]
+	chromedriver!(No symbol) [0x29a9a5]
+	chromedriver!(No symbol) [0x27d8a6]
+	chromedriver!(No symbol) [0x250229]
+	chromedriver!(No symbol) [0x250fe4]
+	chromedriver!GetHandleVerifier [0x6948b9+2785c9]
+	chromedriver!GetHandleVerifier [0x68feb5+273bc5]
+	chromedriver!GetHandleVerifier [0x6ae06b+291d7b]
+	chromedriver!GetHandleVerifier [0x445cc8+299d8]
+	chromedriver!GetHandleVerifier [0x44d9fd+3170d]
+	chromedriver!GetHandleVerifier [0x4358c8+195d8]
+	chromedriver!GetHandleVerifier [0x435a92+197a2]
+	chromedriver!GetHandleVerifier [0x41ee9a+2baa]
+	KERNEL32!BaseThreadInitThunk [0x75035d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7707d81b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7707d7a1+231]
+
+2026-04-05 16:08:19,588 | INFO | 
+[2/66] Procesando: Moralillo MET CP
+2026-04-05 16:08:34,596 | INFO |   Meses en rango: 11/60
+2026-04-05 16:08:34,655 | WARNING |     Error mes 202301: Message: element not interactable: Element is not currently visible and may not be manipulated
+  (Session info: chrome=146.0.7680.178); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x42cdf3+10b03]
+	chromedriver!GetHandleVerifier [0x42cf24+10c34]
+	chromedriver!(No symbol) [0x212120]
+	chromedriver!(No symbol) [0x218d51]
+	chromedriver!(No symbol) [0x21b02a]
+	chromedriver!(No symbol) [0x21b0b8]
+	chromedriver!(No symbol) [0x25e6ad]
+	chromedriver!(No symbol) [0x252700]
+	chromedriver!(No symbol) [0x27db0c]
+	chromedriver!(No symbol) [0x2516e4]
+	chromedriver!(No symbol) [0x27dcd4]
+	chromedriver!(No symbol) [0x29a9a5]
+	chromedriver!(No symbol) [0x27d8a6]
+	chromedriver!(No symbol) [0x250229]
+	chromedriver!(No symbol) [0x250fe4]
+	chromedriver!GetHandleVerifier [0x6948b9+2785c9]
+	chromedriver!GetHandleVerifier [0x68feb5+273bc5]
+	chromedriver!GetHandleVerifier [0x6ae06b+291d7b]
+	chromedriver!GetHandleVerifier [0x445cc8+299d8]
+	chromedriver!GetHandleVerifier [0x44d9fd+3170d]
+	chromedriver!GetHandleVerifier [0x4358c8+195d8]
+	chromedriver!GetHandleVerifier [0x435a92+197a2]
+	chromedriver!GetHandleVerifier [0x41ee9a+2baa]
+	KERNEL32!BaseThreadInitThunk [0x75035d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7707d81b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7707d7a1+231]
+
+2026-04-05 16:08:42,840 | WARNING |     Error mes 202302: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x42cdf3+10b03]
+	chromedriver!GetHandleVerifier [0x42cf24+10c34]
+	chromedriver!(No symbol) [0x212120]
+	chromedriver!(No symbol) [0x25abca]
+	chromedriver!(No symbol) [0x25ae6b]
+	chromedriver!(No symbol) [0x29d0b2]
+	chromedriver!(No symbol) [0x27db54]
+	chromedriver!(No symbol) [0x29a9a5]
+	chromedriver!(No symbol) [0x27d8a6]
+	chromedriver!(No symbol) [0x250229]
+	chromedriver!(No symbol) [0x250fe4]
+	chromedriver!GetHandleVerifier [0x6948b9+2785c9]
+	chromedriver!GetHandleVerifier [0x68feb5+273bc5]
+	chromedriver!GetHandleVerifier [0x6ae06b+291d7b]
+	chromedriver!GetHandleVerifier [0x445cc8+299d8]
+	chromedriver!GetHandleVerifier [0x44d9fd+3170d]
+	chromedriver!GetHandleVerifier [0x4358c8+195d8]
+	chromedriver!GetHandleVerifier [0x435a92+197a2]
+	chromedriver!GetHandleVerifier [0x41ee9a+2baa]
+	KERNEL32!BaseThreadInitThunk [0x75035d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7707d81b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7707d7a1+231]
+
+2026-04-05 16:08:51,002 | WARNING |     Error mes 202303: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x42cdf3+10b03]
+	chromedriver!GetHandleVerifier [0x42cf24+10c34]
+	chromedriver!(No symbol) [0x212120]
+	chromedriver!(No symbol) [0x25abca]
+	chromedriver!(No symbol) [0x25ae6b]
+	chromedriver!(No symbol) [0x29d0b2]
+	chromedriver!(No symbol) [0x27db54]
+	chromedriver!(No symbol) [0x29a9a5]
+	chromedriver!(No symbol) [0x27d8a6]
+	chromedriver!(No symbol) [0x250229]
+	chromedriver!(No symbol) [0x250fe4]
+	chromedriver!GetHandleVerifier [0x6948b9+2785c9]
+	chromedriver!GetHandleVerifier [0x68feb5+273bc5]
+	chromedriver!GetHandleVerifier [0x6ae06b+291d7b]
+	chromedriver!GetHandleVerifier [0x445cc8+299d8]
+	chromedriver!GetHandleVerifier [0x44d9fd+3170d]
+	chromedriver!GetHandleVerifier [0x4358c8+195d8]
+	chromedriver!GetHandleVerifier [0x435a92+197a2]
+	chromedriver!GetHandleVerifier [0x41ee9a+2baa]
+	KERNEL32!BaseThreadInitThunk [0x75035d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7707d81b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7707d7a1+231]
+
+2026-04-05 16:08:59,129 | WARNING |     Error mes 202304: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x42cdf3+10b03]
+	chromedriver!GetHandleVerifier [0x42cf24+10c34]
+	chromedriver!(No symbol) [0x212120]
+	chromedriver!(No symbol) [0x25abca]
+	chromedriver!(No symbol) [0x25ae6b]
+	chromedriver!(No symbol) [0x29d0b2]
+	chromedriver!(No symbol) [0x27db54]
+	chromedriver!(No symbol) [0x29a9a5]
+	chromedriver!(No symbol) [0x27d8a6]
+	chromedriver!(No symbol) [0x250229]
+	chromedriver!(No symbol) [0x250fe4]
+	chromedriver!GetHandleVerifier [0x6948b9+2785c9]
+	chromedriver!GetHandleVerifier [0x68feb5+273bc5]
+	chromedriver!GetHandleVerifier [0x6ae06b+291d7b]
+	chromedriver!GetHandleVerifier [0x445cc8+299d8]
+	chromedriver!GetHandleVerifier [0x44d9fd+3170d]
+	chromedriver!GetHandleVerifier [0x4358c8+195d8]
+	chromedriver!GetHandleVerifier [0x435a92+197a2]
+	chromedriver!GetHandleVerifier [0x41ee9a+2baa]
+	KERNEL32!BaseThreadInitThunk [0x75035d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7707d81b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7707d7a1+231]
+
+2026-04-05 16:09:07,286 | WARNING |     Error mes 202305: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x42cdf3+10b03]
+	chromedriver!GetHandleVerifier [0x42cf24+10c34]
+	chromedriver!(No symbol) [0x212120]
+	chromedriver!(No symbol) [0x25abca]
+	chromedriver!(No symbol) [0x25ae6b]
+	chromedriver!(No symbol) [0x29d0b2]
+	chromedriver!(No symbol) [0x27db54]
+	chromedriver!(No symbol) [0x29a9a5]
+	chromedriver!(No symbol) [0x27d8a6]
+	chromedriver!(No symbol) [0x250229]
+	chromedriver!(No symbol) [0x250fe4]
+	chromedriver!GetHandleVerifier [0x6948b9+2785c9]
+	chromedriver!GetHandleVerifier [0x68feb5+273bc5]
+	chromedriver!GetHandleVerifier [0x6ae06b+291d7b]
+	chromedriver!GetHandleVerifier [0x445cc8+299d8]
+	chromedriver!GetHandleVerifier [0x44d9fd+3170d]
+	chromedriver!GetHandleVerifier [0x4358c8+195d8]
+	chromedriver!GetHandleVerifier [0x435a92+197a2]
+	chromedriver!GetHandleVerifier [0x41ee9a+2baa]
+	KERNEL32!BaseThreadInitThunk [0x75035d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7707d81b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7707d7a1+231]
+
+2026-04-05 16:09:15,477 | WARNING |     Error mes 202306: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x42cdf3+10b03]
+	chromedriver!GetHandleVerifier [0x42cf24+10c34]
+	chromedriver!(No symbol) [0x212120]
+	chromedriver!(No symbol) [0x25abca]
+	chromedriver!(No symbol) [0x25ae6b]
+	chromedriver!(No symbol) [0x29d0b2]
+	chromedriver!(No symbol) [0x27db54]
+	chromedriver!(No symbol) [0x29a9a5]
+	chromedriver!(No symbol) [0x27d8a6]
+	chromedriver!(No symbol) [0x250229]
+	chromedriver!(No symbol) [0x250fe4]
+	chromedriver!GetHandleVerifier [0x6948b9+2785c9]
+	chromedriver!GetHandleVerifier [0x68feb5+273bc5]
+	chromedriver!GetHandleVerifier [0x6ae06b+291d7b]
+	chromedriver!GetHandleVerifier [0x445cc8+299d8]
+	chromedriver!GetHandleVerifier [0x44d9fd+3170d]
+	chromedriver!GetHandleVerifier [0x4358c8+195d8]
+	chromedriver!GetHandleVerifier [0x435a92+197a2]
+	chromedriver!GetHandleVerifier [0x41ee9a+2baa]
+	KERNEL32!BaseThreadInitThunk [0x75035d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7707d81b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7707d7a1+231]
+
+2026-04-05 16:09:23,663 | WARNING |     Error mes 202307: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x42cdf3+10b03]
+	chromedriver!GetHandleVerifier [0x42cf24+10c34]
+	chromedriver!(No symbol) [0x212120]
+	chromedriver!(No symbol) [0x25abca]
+	chromedriver!(No symbol) [0x25ae6b]
+	chromedriver!(No symbol) [0x29d0b2]
+	chromedriver!(No symbol) [0x27db54]
+	chromedriver!(No symbol) [0x29a9a5]
+	chromedriver!(No symbol) [0x27d8a6]
+	chromedriver!(No symbol) [0x250229]
+	chromedriver!(No symbol) [0x250fe4]
+	chromedriver!GetHandleVerifier [0x6948b9+2785c9]
+	chromedriver!GetHandleVerifier [0x68feb5+273bc5]
+	chromedriver!GetHandleVerifier [0x6ae06b+291d7b]
+	chromedriver!GetHandleVerifier [0x445cc8+299d8]
+	chromedriver!GetHandleVerifier [0x44d9fd+3170d]
+	chromedriver!GetHandleVerifier [0x4358c8+195d8]
+	chromedriver!GetHandleVerifier [0x435a92+197a2]
+	chromedriver!GetHandleVerifier [0x41ee9a+2baa]
+	KERNEL32!BaseThreadInitThunk [0x75035d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7707d81b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7707d7a1+231]
+
+2026-04-05 16:09:31,823 | WARNING |     Error mes 202308: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x42cdf3+10b03]
+	chromedriver!GetHandleVerifier [0x42cf24+10c34]
+	chromedriver!(No symbol) [0x212120]
+	chromedriver!(No symbol) [0x25abca]
+	chromedriver!(No symbol) [0x25ae6b]
+	chromedriver!(No symbol) [0x29d0b2]
+	chromedriver!(No symbol) [0x27db54]
+	chromedriver!(No symbol) [0x29a9a5]
+	chromedriver!(No symbol) [0x27d8a6]
+	chromedriver!(No symbol) [0x250229]
+	chromedriver!(No symbol) [0x250fe4]
+	chromedriver!GetHandleVerifier [0x6948b9+2785c9]
+	chromedriver!GetHandleVerifier [0x68feb5+273bc5]
+	chromedriver!GetHandleVerifier [0x6ae06b+291d7b]
+	chromedriver!GetHandleVerifier [0x445cc8+299d8]
+	chromedriver!GetHandleVerifier [0x44d9fd+3170d]
+	chromedriver!GetHandleVerifier [0x4358c8+195d8]
+	chromedriver!GetHandleVerifier [0x435a92+197a2]
+	chromedriver!GetHandleVerifier [0x41ee9a+2baa]
+	KERNEL32!BaseThreadInitThunk [0x75035d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7707d81b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7707d7a1+231]
+
+2026-04-05 16:09:39,946 | WARNING |     Error mes 202309: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x42cdf3+10b03]
+	chromedriver!GetHandleVerifier [0x42cf24+10c34]
+	chromedriver!(No symbol) [0x212120]
+	chromedriver!(No symbol) [0x25abca]
+	chromedriver!(No symbol) [0x25ae6b]
+	chromedriver!(No symbol) [0x29d0b2]
+	chromedriver!(No symbol) [0x27db54]
+	chromedriver!(No symbol) [0x29a9a5]
+	chromedriver!(No symbol) [0x27d8a6]
+	chromedriver!(No symbol) [0x250229]
+	chromedriver!(No symbol) [0x250fe4]
+	chromedriver!GetHandleVerifier [0x6948b9+2785c9]
+	chromedriver!GetHandleVerifier [0x68feb5+273bc5]
+	chromedriver!GetHandleVerifier [0x6ae06b+291d7b]
+	chromedriver!GetHandleVerifier [0x445cc8+299d8]
+	chromedriver!GetHandleVerifier [0x44d9fd+3170d]
+	chromedriver!GetHandleVerifier [0x4358c8+195d8]
+	chromedriver!GetHandleVerifier [0x435a92+197a2]
+	chromedriver!GetHandleVerifier [0x41ee9a+2baa]
+	KERNEL32!BaseThreadInitThunk [0x75035d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7707d81b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7707d7a1+231]
+
+2026-04-05 16:09:48,085 | WARNING |     Error mes 202310: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x42cdf3+10b03]
+	chromedriver!GetHandleVerifier [0x42cf24+10c34]
+	chromedriver!(No symbol) [0x212120]
+	chromedriver!(No symbol) [0x25abca]
+	chromedriver!(No symbol) [0x25ae6b]
+	chromedriver!(No symbol) [0x29d0b2]
+	chromedriver!(No symbol) [0x27db54]
+	chromedriver!(No symbol) [0x29a9a5]
+	chromedriver!(No symbol) [0x27d8a6]
+	chromedriver!(No symbol) [0x250229]
+	chromedriver!(No symbol) [0x250fe4]
+	chromedriver!GetHandleVerifier [0x6948b9+2785c9]
+	chromedriver!GetHandleVerifier [0x68feb5+273bc5]
+	chromedriver!GetHandleVerifier [0x6ae06b+291d7b]
+	chromedriver!GetHandleVerifier [0x445cc8+299d8]
+	chromedriver!GetHandleVerifier [0x44d9fd+3170d]
+	chromedriver!GetHandleVerifier [0x4358c8+195d8]
+	chromedriver!GetHandleVerifier [0x435a92+197a2]
+	chromedriver!GetHandleVerifier [0x41ee9a+2baa]
+	KERNEL32!BaseThreadInitThunk [0x75035d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7707d81b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7707d7a1+231]
+
+2026-04-05 16:09:56,226 | WARNING |     Error mes 202311: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x42cdf3+10b03]
+	chromedriver!GetHandleVerifier [0x42cf24+10c34]
+	chromedriver!(No symbol) [0x212120]
+	chromedriver!(No symbol) [0x25abca]
+	chromedriver!(No symbol) [0x25ae6b]
+	chromedriver!(No symbol) [0x29d0b2]
+	chromedriver!(No symbol) [0x27db54]
+	chromedriver!(No symbol) [0x29a9a5]
+	chromedriver!(No symbol) [0x27d8a6]
+	chromedriver!(No symbol) [0x250229]
+	chromedriver!(No symbol) [0x250fe4]
+	chromedriver!GetHandleVerifier [0x6948b9+2785c9]
+	chromedriver!GetHandleVerifier [0x68feb5+273bc5]
+	chromedriver!GetHandleVerifier [0x6ae06b+291d7b]
+	chromedriver!GetHandleVerifier [0x445cc8+299d8]
+	chromedriver!GetHandleVerifier [0x44d9fd+3170d]
+	chromedriver!GetHandleVerifier [0x4358c8+195d8]
+	chromedriver!GetHandleVerifier [0x435a92+197a2]
+	chromedriver!GetHandleVerifier [0x41ee9a+2baa]
+	KERNEL32!BaseThreadInitThunk [0x75035d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7707d81b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7707d7a1+231]
+
+2026-04-05 16:09:56,228 | INFO |   Sin datos para guardar: Moralillo MET CP
+2026-04-05 16:09:57,239 | INFO | 
+[3/66] Procesando: San Roque MET CP
+2026-04-05 16:10:11,897 | INFO |   Meses en rango: 12/60
+2026-04-05 16:10:11,957 | WARNING |     Error mes 202301: Message: element not interactable: Element is not currently visible and may not be manipulated
+  (Session info: chrome=146.0.7680.178); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x42cdf3+10b03]
+	chromedriver!GetHandleVerifier [0x42cf24+10c34]
+	chromedriver!(No symbol) [0x212120]
+	chromedriver!(No symbol) [0x218d51]
+	chromedriver!(No symbol) [0x21b02a]
+	chromedriver!(No symbol) [0x21b0b8]
+	chromedriver!(No symbol) [0x25e6ad]
+	chromedriver!(No symbol) [0x252700]
+	chromedriver!(No symbol) [0x27db0c]
+	chromedriver!(No symbol) [0x2516e4]
+	chromedriver!(No symbol) [0x27dcd4]
+	chromedriver!(No symbol) [0x29a9a5]
+	chromedriver!(No symbol) [0x27d8a6]
+	chromedriver!(No symbol) [0x250229]
+	chromedriver!(No symbol) [0x250fe4]
+	chromedriver!GetHandleVerifier [0x6948b9+2785c9]
+	chromedriver!GetHandleVerifier [0x68feb5+273bc5]
+	chromedriver!GetHandleVerifier [0x6ae06b+291d7b]
+	chromedriver!GetHandleVerifier [0x445cc8+299d8]
+	chromedriver!GetHandleVerifier [0x44d9fd+3170d]
+	chromedriver!GetHandleVerifier [0x4358c8+195d8]
+	chromedriver!GetHandleVerifier [0x435a92+197a2]
+	chromedriver!GetHandleVerifier [0x41ee9a+2baa]
+	KERNEL32!BaseThreadInitThunk [0x75035d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7707d81b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7707d7a1+231]
+
+2026-04-05 16:10:20,090 | WARNING |     Error mes 202302: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x42cdf3+10b03]
+	chromedriver!GetHandleVerifier [0x42cf24+10c34]
+	chromedriver!(No symbol) [0x212120]
+	chromedriver!(No symbol) [0x25abca]
+	chromedriver!(No symbol) [0x25ae6b]
+	chromedriver!(No symbol) [0x29d0b2]
+	chromedriver!(No symbol) [0x27db54]
+	chromedriver!(No symbol) [0x29a9a5]
+	chromedriver!(No symbol) [0x27d8a6]
+	chromedriver!(No symbol) [0x250229]
+	chromedriver!(No symbol) [0x250fe4]
+	chromedriver!GetHandleVerifier [0x6948b9+2785c9]
+	chromedriver!GetHandleVerifier [0x68feb5+273bc5]
+	chromedriver!GetHandleVerifier [0x6ae06b+291d7b]
+	chromedriver!GetHandleVerifier [0x445cc8+299d8]
+	chromedriver!GetHandleVerifier [0x44d9fd+3170d]
+	chromedriver!GetHandleVerifier [0x4358c8+195d8]
+	chromedriver!GetHandleVerifier [0x435a92+197a2]
+	chromedriver!GetHandleVerifier [0x41ee9a+2baa]
+	KERNEL32!BaseThreadInitThunk [0x75035d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7707d81b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7707d7a1+231]
+
+2026-04-05 16:10:28,228 | WARNING |     Error mes 202303: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x42cdf3+10b03]
+	chromedriver!GetHandleVerifier [0x42cf24+10c34]
+	chromedriver!(No symbol) [0x212120]
+	chromedriver!(No symbol) [0x25abca]
+	chromedriver!(No symbol) [0x25ae6b]
+	chromedriver!(No symbol) [0x29d0b2]
+	chromedriver!(No symbol) [0x27db54]
+	chromedriver!(No symbol) [0x29a9a5]
+	chromedriver!(No symbol) [0x27d8a6]
+	chromedriver!(No symbol) [0x250229]
+	chromedriver!(No symbol) [0x250fe4]
+	chromedriver!GetHandleVerifier [0x6948b9+2785c9]
+	chromedriver!GetHandleVerifier [0x68feb5+273bc5]
+	chromedriver!GetHandleVerifier [0x6ae06b+291d7b]
+	chromedriver!GetHandleVerifier [0x445cc8+299d8]
+	chromedriver!GetHandleVerifier [0x44d9fd+3170d]
+	chromedriver!GetHandleVerifier [0x4358c8+195d8]
+	chromedriver!GetHandleVerifier [0x435a92+197a2]
+	chromedriver!GetHandleVerifier [0x41ee9a+2baa]
+	KERNEL32!BaseThreadInitThunk [0x75035d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7707d81b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7707d7a1+231]
+
+2026-04-05 16:10:36,429 | WARNING |     Error mes 202304: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x42cdf3+10b03]
+	chromedriver!GetHandleVerifier [0x42cf24+10c34]
+	chromedriver!(No symbol) [0x212120]
+	chromedriver!(No symbol) [0x25abca]
+	chromedriver!(No symbol) [0x25ae6b]
+	chromedriver!(No symbol) [0x29d0b2]
+	chromedriver!(No symbol) [0x27db54]
+	chromedriver!(No symbol) [0x29a9a5]
+	chromedriver!(No symbol) [0x27d8a6]
+	chromedriver!(No symbol) [0x250229]
+	chromedriver!(No symbol) [0x250fe4]
+	chromedriver!GetHandleVerifier [0x6948b9+2785c9]
+	chromedriver!GetHandleVerifier [0x68feb5+273bc5]
+	chromedriver!GetHandleVerifier [0x6ae06b+291d7b]
+	chromedriver!GetHandleVerifier [0x445cc8+299d8]
+	chromedriver!GetHandleVerifier [0x44d9fd+3170d]
+	chromedriver!GetHandleVerifier [0x4358c8+195d8]
+	chromedriver!GetHandleVerifier [0x435a92+197a2]
+	chromedriver!GetHandleVerifier [0x41ee9a+2baa]
+	KERNEL32!BaseThreadInitThunk [0x75035d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7707d81b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7707d7a1+231]
+
+2026-04-05 16:10:44,632 | WARNING |     Error mes 202305: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x42cdf3+10b03]
+	chromedriver!GetHandleVerifier [0x42cf24+10c34]
+	chromedriver!(No symbol) [0x212120]
+	chromedriver!(No symbol) [0x25abca]
+	chromedriver!(No symbol) [0x25ae6b]
+	chromedriver!(No symbol) [0x29d0b2]
+	chromedriver!(No symbol) [0x27db54]
+	chromedriver!(No symbol) [0x29a9a5]
+	chromedriver!(No symbol) [0x27d8a6]
+	chromedriver!(No symbol) [0x250229]
+	chromedriver!(No symbol) [0x250fe4]
+	chromedriver!GetHandleVerifier [0x6948b9+2785c9]
+	chromedriver!GetHandleVerifier [0x68feb5+273bc5]
+	chromedriver!GetHandleVerifier [0x6ae06b+291d7b]
+	chromedriver!GetHandleVerifier [0x445cc8+299d8]
+	chromedriver!GetHandleVerifier [0x44d9fd+3170d]
+	chromedriver!GetHandleVerifier [0x4358c8+195d8]
+	chromedriver!GetHandleVerifier [0x435a92+197a2]
+	chromedriver!GetHandleVerifier [0x41ee9a+2baa]
+	KERNEL32!BaseThreadInitThunk [0x75035d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7707d81b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7707d7a1+231]
+
+2026-04-05 16:10:52,852 | WARNING |     Error mes 202306: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x42cdf3+10b03]
+	chromedriver!GetHandleVerifier [0x42cf24+10c34]
+	chromedriver!(No symbol) [0x212120]
+	chromedriver!(No symbol) [0x25abca]
+	chromedriver!(No symbol) [0x25ae6b]
+	chromedriver!(No symbol) [0x29d0b2]
+	chromedriver!(No symbol) [0x27db54]
+	chromedriver!(No symbol) [0x29a9a5]
+	chromedriver!(No symbol) [0x27d8a6]
+	chromedriver!(No symbol) [0x250229]
+	chromedriver!(No symbol) [0x250fe4]
+	chromedriver!GetHandleVerifier [0x6948b9+2785c9]
+	chromedriver!GetHandleVerifier [0x68feb5+273bc5]
+	chromedriver!GetHandleVerifier [0x6ae06b+291d7b]
+	chromedriver!GetHandleVerifier [0x445cc8+299d8]
+	chromedriver!GetHandleVerifier [0x44d9fd+3170d]
+	chromedriver!GetHandleVerifier [0x4358c8+195d8]
+	chromedriver!GetHandleVerifier [0x435a92+197a2]
+	chromedriver!GetHandleVerifier [0x41ee9a+2baa]
+	KERNEL32!BaseThreadInitThunk [0x75035d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7707d81b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7707d7a1+231]
+
+2026-04-05 16:11:00,996 | WARNING |     Error mes 202307: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x42cdf3+10b03]
+	chromedriver!GetHandleVerifier [0x42cf24+10c34]
+	chromedriver!(No symbol) [0x212120]
+	chromedriver!(No symbol) [0x25abca]
+	chromedriver!(No symbol) [0x25ae6b]
+	chromedriver!(No symbol) [0x29d0b2]
+	chromedriver!(No symbol) [0x27db54]
+	chromedriver!(No symbol) [0x29a9a5]
+	chromedriver!(No symbol) [0x27d8a6]
+	chromedriver!(No symbol) [0x250229]
+	chromedriver!(No symbol) [0x250fe4]
+	chromedriver!GetHandleVerifier [0x6948b9+2785c9]
+	chromedriver!GetHandleVerifier [0x68feb5+273bc5]
+	chromedriver!GetHandleVerifier [0x6ae06b+291d7b]
+	chromedriver!GetHandleVerifier [0x445cc8+299d8]
+	chromedriver!GetHandleVerifier [0x44d9fd+3170d]
+	chromedriver!GetHandleVerifier [0x4358c8+195d8]
+	chromedriver!GetHandleVerifier [0x435a92+197a2]
+	chromedriver!GetHandleVerifier [0x41ee9a+2baa]
+	KERNEL32!BaseThreadInitThunk [0x75035d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7707d81b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7707d7a1+231]
+
+2026-04-05 16:11:09,129 | WARNING |     Error mes 202308: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x42cdf3+10b03]
+	chromedriver!GetHandleVerifier [0x42cf24+10c34]
+	chromedriver!(No symbol) [0x212120]
+	chromedriver!(No symbol) [0x25abca]
+	chromedriver!(No symbol) [0x25ae6b]
+	chromedriver!(No symbol) [0x29d0b2]
+	chromedriver!(No symbol) [0x27db54]
+	chromedriver!(No symbol) [0x29a9a5]
+	chromedriver!(No symbol) [0x27d8a6]
+	chromedriver!(No symbol) [0x250229]
+	chromedriver!(No symbol) [0x250fe4]
+	chromedriver!GetHandleVerifier [0x6948b9+2785c9]
+	chromedriver!GetHandleVerifier [0x68feb5+273bc5]
+	chromedriver!GetHandleVerifier [0x6ae06b+291d7b]
+	chromedriver!GetHandleVerifier [0x445cc8+299d8]
+	chromedriver!GetHandleVerifier [0x44d9fd+3170d]
+	chromedriver!GetHandleVerifier [0x4358c8+195d8]
+	chromedriver!GetHandleVerifier [0x435a92+197a2]
+	chromedriver!GetHandleVerifier [0x41ee9a+2baa]
+	KERNEL32!BaseThreadInitThunk [0x75035d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7707d81b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7707d7a1+231]
+
+2026-04-05 16:35:52,519 | INFO | Meses objetivo: ['202301', '202302', '202303', '202304', '202305', '202306', '202307', '202308', '202309', '202310', '202311', '202312']
+2026-04-05 16:35:52,527 | INFO | ====== WebDriver manager ======
+2026-04-05 16:35:53,454 | INFO | Get LATEST chromedriver version for google-chrome
+2026-04-05 16:35:53,587 | INFO | Get LATEST chromedriver version for google-chrome
+2026-04-05 16:35:53,664 | INFO | Driver [C:\Users\Wilbert_k\.wdm\drivers\chromedriver\win64\146.0.7680.165\chromedriver-win32/chromedriver.exe] found in cache
+2026-04-05 16:36:10,913 | INFO | Estaciones unicas encontradas: 66
+2026-04-05 16:36:10,913 | INFO | 
+[1/66] Amazonas HID HLM
+2026-04-05 16:36:25,913 | INFO |   Meses en rango: 5/27
+2026-04-05 16:36:31,989 | INFO |     202308: 32 filas OK
+2026-04-05 16:36:38,054 | INFO |     202309: 31 filas OK
+2026-04-05 16:36:44,119 | INFO |     202310: 32 filas OK
+2026-04-05 16:36:50,179 | INFO |     202311: 31 filas OK
+2026-04-05 16:36:56,245 | INFO |     202312: 32 filas OK
+2026-04-05 16:36:56,274 | INFO |   GUARDADO: loreto_Amazonas_HID_HLM.csv (158 filas)
+2026-04-05 16:36:56,274 | INFO | 
+[2/66] Moralillo MET CP
+2026-04-05 16:37:11,312 | INFO |   Meses en rango: 11/60
+2026-04-05 16:37:17,406 | INFO |     202301: 32 filas OK
+2026-04-05 16:37:23,493 | INFO |     202302: 29 filas OK
+2026-04-05 16:37:29,586 | INFO |     202303: 32 filas OK
+2026-04-05 16:37:35,707 | INFO |     202304: 31 filas OK
+2026-04-05 16:37:41,830 | INFO |     202305: 32 filas OK
+2026-04-05 16:37:47,936 | INFO |     202306: 31 filas OK
+2026-04-05 16:37:54,037 | INFO |     202307: 32 filas OK
+2026-04-05 16:38:00,150 | INFO |     202308: 32 filas OK
+2026-04-05 16:38:06,332 | INFO |     202309: 31 filas OK
+2026-04-05 16:38:12,422 | INFO |     202310: 32 filas OK
+2026-04-05 16:38:18,511 | INFO |     202311: 31 filas OK
+2026-04-05 16:38:18,518 | INFO |   GUARDADO: loreto_Moralillo_MET_CP.csv (345 filas)
+2026-04-05 16:38:18,518 | INFO | 
+[3/66] San Roque MET CP
+2026-04-05 16:38:34,022 | INFO |   Meses en rango: 12/60
+2026-04-05 16:38:40,150 | INFO |     202301: 32 filas OK
+2026-04-05 16:38:46,251 | INFO |     202302: 29 filas OK
+2026-04-05 16:38:52,389 | INFO |     202303: 32 filas OK
+2026-04-05 16:38:58,486 | INFO |     202304: 31 filas OK
+2026-04-05 16:39:04,584 | INFO |     202305: 32 filas OK
+2026-04-05 16:39:10,684 | INFO |     202306: 31 filas OK
+2026-04-05 16:39:16,790 | INFO |     202307: 32 filas OK
+2026-04-05 16:39:22,888 | INFO |     202308: 32 filas OK
+2026-04-05 16:39:28,993 | INFO |     202309: 31 filas OK
+2026-04-05 16:39:35,091 | INFO |     202310: 32 filas OK
+2026-04-05 16:39:41,186 | INFO |     202311: 31 filas OK
+2026-04-05 16:39:47,284 | INFO |     202312: 32 filas OK
+2026-04-05 16:39:47,512 | INFO |   GUARDADO: loreto_San_Roque_MET_CP.csv (377 filas)
+2026-04-05 16:39:47,513 | INFO | 
+[4/66] Puente Itaya HID HLM
+2026-04-05 16:40:02,312 | INFO |   Meses en rango: 5/19
+2026-04-05 16:40:08,397 | INFO |     202308: 32 filas OK
+2026-04-05 16:40:14,493 | INFO |     202309: 31 filas OK
+2026-04-05 16:40:20,568 | INFO |     202310: 32 filas OK
+2026-04-05 16:40:26,638 | INFO |     202311: 31 filas OK
+2026-04-05 16:40:32,721 | INFO |     202312: 32 filas OK
+2026-04-05 16:40:32,733 | INFO |   GUARDADO: loreto_Puente_Itaya_HID_HLM.csv (158 filas)
+2026-04-05 16:40:32,734 | INFO | 
+[5/66] Puerto Almendra HID HLM
+2026-04-05 16:40:47,730 | INFO |   Meses en rango: 5/60
+2026-04-05 16:40:53,793 | INFO |     202308: 1 filas OK
+2026-04-05 16:40:59,860 | INFO |     202309: 31 filas OK
+2026-04-05 16:41:05,930 | INFO |     202310: 32 filas OK
+2026-04-05 16:41:12,015 | INFO |     202311: 31 filas OK
+2026-04-05 16:41:18,085 | INFO |     202312: 32 filas OK
+2026-04-05 16:41:18,104 | INFO |   GUARDADO: loreto_Puerto_Almendra_HID_HLM.csv (127 filas)
+2026-04-05 16:41:18,106 | INFO | 
+[6/66] Seda Loreto HID HLM
+2026-04-05 16:41:33,671 | INFO |   Meses en rango: 5/60
+2026-04-05 16:41:39,740 | INFO |     202308: 32 filas OK
+2026-04-05 16:41:45,815 | INFO |     202309: 31 filas OK
+2026-04-05 16:41:51,887 | INFO |     202310: 32 filas OK
+2026-04-05 16:41:57,962 | INFO |     202311: 31 filas OK
+2026-04-05 16:42:04,034 | INFO |     202312: 32 filas OK
+2026-04-05 16:42:04,041 | INFO |   GUARDADO: loreto_Seda_Loreto_HID_HLM.csv (158 filas)
+2026-04-05 16:42:04,042 | INFO | 
+[7/66] Angamos MET CO
+2026-04-05 16:42:19,195 | INFO |   Meses en rango: 12/60
+2026-04-05 16:42:25,287 | INFO |     202301: 32 filas OK
+2026-04-05 16:42:31,816 | INFO |     202302: 29 filas OK
+2026-04-05 16:42:37,914 | INFO |     202303: 32 filas OK
+2026-04-05 16:42:44,015 | INFO |     202304: 31 filas OK
+2026-04-05 16:42:50,114 | INFO |     202305: 32 filas OK
+2026-04-05 16:42:56,209 | INFO |     202306: 31 filas OK
+2026-04-05 16:43:02,301 | INFO |     202307: 32 filas OK
+2026-04-05 16:43:08,395 | INFO |     202308: 32 filas OK
+2026-04-05 16:43:14,481 | INFO |     202309: 31 filas OK
+2026-04-05 16:43:20,578 | INFO |     202310: 32 filas OK
+2026-04-05 16:43:26,668 | INFO |     202311: 31 filas OK
+2026-04-05 16:43:32,760 | INFO |     202312: 32 filas OK
+2026-04-05 16:43:32,777 | INFO |   GUARDADO: loreto_Angamos_MET_CO.csv (377 filas)
+2026-04-05 16:43:32,777 | INFO | 
+[8/66] Angamos HID HLM
+2026-04-05 16:43:47,828 | INFO |   Meses en rango: 12/60
+2026-04-05 16:43:53,919 | INFO |     202301: 32 filas OK
+2026-04-05 16:44:00,010 | INFO |     202302: 29 filas OK
+2026-04-05 16:44:06,103 | INFO |     202303: 32 filas OK
+2026-04-05 16:44:12,194 | INFO |     202304: 31 filas OK
+2026-04-05 16:44:18,294 | INFO |     202305: 32 filas OK
+2026-04-05 16:44:24,385 | INFO |     202306: 31 filas OK
+2026-04-05 16:44:30,475 | INFO |     202307: 32 filas OK
+2026-04-05 16:44:36,566 | INFO |     202308: 32 filas OK
+2026-04-05 16:44:42,653 | INFO |     202309: 31 filas OK
+2026-04-05 16:44:48,744 | INFO |     202310: 32 filas OK
+2026-04-05 16:44:54,839 | INFO |     202311: 31 filas OK
+2026-04-05 16:45:00,995 | INFO |     202312: 32 filas OK
+2026-04-05 16:45:01,012 | INFO |   GUARDADO: loreto_Angamos_HID_HLM.csv (377 filas)
+2026-04-05 16:45:01,013 | INFO | 
+[9/66] Borja MET PLU
+2026-04-05 16:45:16,216 | INFO |   Meses en rango: 12/60
+2026-04-05 16:45:22,292 | INFO |     202301: 32 filas OK
+2026-04-05 16:45:28,365 | INFO |     202302: 29 filas OK
+2026-04-05 16:45:34,442 | INFO |     202303: 32 filas OK
+2026-04-05 16:45:40,517 | INFO |     202304: 31 filas OK
+2026-04-05 16:45:46,580 | INFO |     202305: 2 filas OK
+2026-04-05 16:45:52,632 | INFO |     202306: 4 filas OK
+2026-04-05 16:45:58,685 | INFO |     202307: 2 filas OK
+2026-04-05 16:46:04,741 | INFO |     202308: 6 filas OK
+2026-04-05 16:46:10,795 | INFO |     202309: 3 filas OK
+2026-04-05 16:46:16,846 | INFO |     202310: 2 filas OK
+2026-04-05 16:46:22,897 | INFO |     202311: 2 filas OK
+2026-04-05 16:46:28,947 | INFO |     202312: 3 filas OK
+2026-04-05 16:46:28,963 | INFO |   GUARDADO: loreto_Borja_MET_PLU.csv (148 filas)
+2026-04-05 16:46:28,963 | INFO | 
+[10/66] El Estrecho MET CO
+2026-04-05 16:46:44,055 | INFO |   Meses en rango: 11/60
+2026-04-05 16:46:50,147 | INFO |     202301: 32 filas OK
+2026-04-05 16:46:56,231 | INFO |     202302: 29 filas OK
+2026-04-05 16:47:02,331 | INFO |     202303: 32 filas OK
+2026-04-05 16:47:08,423 | INFO |     202304: 31 filas OK
+2026-04-05 16:47:14,514 | INFO |     202305: 32 filas OK
+2026-04-05 16:47:20,600 | INFO |     202306: 31 filas OK
+2026-04-05 16:47:26,694 | INFO |     202307: 32 filas OK
+2026-04-05 16:47:32,784 | INFO |     202308: 32 filas OK
+2026-04-05 16:47:38,873 | INFO |     202310: 32 filas OK
+2026-04-05 16:47:44,956 | INFO |     202311: 31 filas OK
+2026-04-05 16:47:51,058 | INFO |     202312: 32 filas OK
+2026-04-05 16:47:51,064 | INFO |   GUARDADO: loreto_El_Estrecho_MET_CO.csv (346 filas)
+2026-04-05 16:47:51,064 | INFO | 
+[11/66] El Estrecho HID HLM
+2026-04-05 16:48:06,111 | INFO |   Meses en rango: 11/60
+2026-04-05 16:48:12,197 | INFO |     202301: 32 filas OK
+2026-04-05 16:48:18,284 | INFO |     202302: 29 filas OK
+2026-04-05 16:48:24,372 | INFO |     202303: 32 filas OK
+2026-04-05 16:48:30,464 | INFO |     202304: 31 filas OK
+2026-04-05 16:48:36,556 | INFO |     202305: 32 filas OK
+2026-04-05 16:48:42,652 | INFO |     202306: 31 filas OK
+2026-04-05 16:48:48,742 | INFO |     202307: 32 filas OK
+2026-04-05 16:48:54,890 | INFO |     202308: 32 filas OK
+2026-04-05 16:49:00,983 | INFO |     202310: 32 filas OK
+2026-04-05 16:49:07,082 | INFO |     202311: 31 filas OK
+2026-04-05 16:49:13,169 | INFO |     202312: 32 filas OK
+2026-04-05 16:49:13,174 | INFO |   GUARDADO: loreto_El_Estrecho_HID_HLM.csv (346 filas)
+2026-04-05 16:49:13,174 | INFO | 
+[12/66] Amazonas MET CO
+2026-04-05 16:49:28,214 | INFO |   Meses en rango: 5/27
+2026-04-05 16:49:58,462 | INFO |   Sin datos: Amazonas MET CO
+2026-04-05 16:49:58,463 | INFO | 
+[13/66] Santa Maria De Nanay HID HLM
+2026-04-05 16:50:13,851 | INFO |   Meses en rango: 9/60
+2026-04-05 16:50:19,921 | INFO |     202304: 31 filas OK
+2026-04-05 16:50:25,966 | INFO |     202305: 1 filas OK
+2026-04-05 16:50:32,040 | INFO |     202306: 31 filas OK
+2026-04-05 16:50:38,109 | INFO |     202307: 32 filas OK
+2026-04-05 16:50:44,176 | INFO |     202308: 32 filas OK
+2026-04-05 16:50:50,257 | INFO |     202309: 31 filas OK
+2026-04-05 16:50:56,323 | INFO |     202310: 32 filas OK
+2026-04-05 16:51:02,392 | INFO |     202311: 31 filas OK
+2026-04-05 16:51:08,458 | INFO |     202312: 32 filas OK
+2026-04-05 16:51:08,473 | INFO |   GUARDADO: loreto_Santa_Maria_De_Nanay_HID_HLM.csv (253 filas)
+2026-04-05 16:51:08,475 | INFO | 
+[14/66] Maniti MET PE
+2026-04-05 16:51:23,656 | INFO |   Meses en rango: 9/60
+2026-04-05 16:51:29,742 | INFO |     202302: 29 filas OK
+2026-04-05 16:51:35,837 | INFO |     202303: 32 filas OK
+2026-04-05 16:51:41,927 | INFO |     202304: 31 filas OK
+2026-04-05 16:51:48,028 | INFO |     202305: 32 filas OK
+2026-04-05 16:51:54,151 | INFO |     202306: 31 filas OK
+2026-04-05 16:52:00,259 | INFO |     202307: 32 filas OK
+2026-04-05 16:52:06,363 | INFO |     202310: 32 filas OK
+2026-04-05 16:52:12,457 | INFO |     202311: 31 filas OK
+2026-04-05 16:52:18,562 | INFO |     202312: 32 filas OK
+2026-04-05 16:52:18,581 | INFO |   GUARDADO: loreto_Maniti_MET_PE.csv (282 filas)
+2026-04-05 16:52:18,581 | INFO | 
+[15/66] Timicurillo HID HLM
+2026-04-05 16:52:33,839 | INFO |   Meses en rango: 5/60
+2026-04-05 16:52:39,939 | INFO |     202308: 32 filas OK
+2026-04-05 16:52:46,009 | INFO |     202309: 31 filas OK
+2026-04-05 16:52:52,077 | INFO |     202310: 32 filas OK
+2026-04-05 16:52:58,157 | INFO |     202311: 31 filas OK
+2026-04-05 16:53:04,228 | INFO |     202312: 32 filas OK
+2026-04-05 16:53:04,236 | INFO |   GUARDADO: loreto_Timicurillo_HID_HLM.csv (158 filas)
+2026-04-05 16:53:04,236 | INFO | 
+[16/66] Santa Cruz MET PLU
+2026-04-05 16:53:19,269 | INFO |   Meses en rango: 9/60
+2026-04-05 16:53:25,350 | INFO |     202304: 31 filas OK
+2026-04-05 16:53:31,402 | INFO |     202305: 1 filas OK
+2026-04-05 16:53:37,475 | INFO |     202306: 31 filas OK
+2026-04-05 16:53:43,556 | INFO |     202307: 32 filas OK
+2026-04-05 16:53:49,660 | INFO |     202308: 32 filas OK
+2026-04-05 16:53:55,790 | INFO |     202309: 31 filas OK
+2026-04-05 16:54:01,876 | INFO |     202310: 32 filas OK
+2026-04-05 16:54:07,952 | INFO |     202311: 31 filas OK
+2026-04-05 16:54:14,031 | INFO |     202312: 32 filas OK
+2026-04-05 16:54:14,044 | INFO |   GUARDADO: loreto_Santa_Cruz_MET_PLU.csv (253 filas)
+2026-04-05 16:54:14,044 | INFO | 
+[17/66] La Libertad MET PLU
+2026-04-05 16:54:29,969 | INFO |   Meses en rango: 11/60
+2026-04-05 16:54:36,066 | INFO |     202301: 32 filas OK
+2026-04-05 16:54:43,059 | INFO |     202302: 29 filas OK
+2026-04-05 16:54:49,142 | INFO |     202304: 31 filas OK
+2026-04-05 16:54:55,249 | INFO |     202305: 32 filas OK
+2026-04-05 16:55:01,378 | INFO |     202306: 31 filas OK
+2026-04-05 16:55:07,475 | INFO |     202307: 9 filas OK
+2026-04-05 16:55:13,549 | INFO |     202308: 6 filas OK
+2026-04-05 16:55:19,627 | INFO |     202309: 3 filas OK
+2026-04-05 16:55:25,689 | INFO |     202310: 2 filas OK
+2026-04-05 16:55:31,763 | INFO |     202311: 5 filas OK
+2026-04-05 16:55:37,827 | INFO |     202312: 3 filas OK
+2026-04-05 16:55:37,916 | INFO |   GUARDADO: loreto_La_Libertad_MET_PLU.csv (183 filas)
+2026-04-05 16:55:37,916 | INFO | 
+[18/66] Bellavista MET PLU
+2026-04-05 16:55:53,716 | INFO |   Meses en rango: 12/60
+2026-04-05 16:55:59,935 | INFO |     202301: 32 filas OK
+2026-04-05 16:56:07,015 | INFO |     202302: 29 filas OK
+2026-04-05 16:56:13,100 | INFO |     202303: 32 filas OK
+2026-04-05 16:56:19,179 | INFO |     202304: 31 filas OK
+2026-04-05 16:56:25,245 | INFO |     202305: 7 filas OK
+2026-04-05 16:56:31,433 | INFO |     202306: 31 filas OK
+2026-04-05 16:56:37,531 | INFO |     202307: 32 filas OK
+2026-04-05 16:56:43,611 | INFO |     202308: 6 filas OK
+2026-04-05 16:56:49,682 | INFO |     202309: 10 filas OK
+2026-04-05 16:56:55,734 | INFO |     202310: 2 filas OK
+2026-04-05 16:57:01,805 | INFO |     202311: 2 filas OK
+2026-04-05 16:57:07,862 | INFO |     202312: 3 filas OK
+2026-04-05 16:57:07,929 | INFO |   GUARDADO: loreto_Bellavista_MET_PLU.csv (217 filas)
+2026-04-05 16:57:07,929 | INFO | 
+[19/66] Santa Cruz HID HLM
+2026-04-05 16:57:23,085 | INFO |   Meses en rango: 9/60
+2026-04-05 16:57:29,170 | INFO |     202304: 31 filas OK
+2026-04-05 16:57:35,223 | INFO |     202305: 1 filas OK
+2026-04-05 16:57:41,310 | INFO |     202306: 31 filas OK
+2026-04-05 16:57:47,382 | INFO |     202307: 32 filas OK
+2026-04-05 16:57:53,450 | INFO |     202308: 32 filas OK
+2026-04-05 16:57:59,527 | INFO |     202309: 31 filas OK
+2026-04-05 16:58:05,602 | INFO |     202310: 32 filas OK
+2026-04-05 16:58:11,683 | INFO |     202311: 31 filas OK
+2026-04-05 16:58:17,752 | INFO |     202312: 32 filas OK
+2026-04-05 16:58:17,773 | INFO |   GUARDADO: loreto_Santa_Cruz_HID_HLM.csv (253 filas)
+2026-04-05 16:58:17,773 | INFO | 
+[20/66] La Libertad HID HLM
+2026-04-05 16:58:33,856 | INFO |   Meses en rango: 11/60
+2026-04-05 16:58:39,946 | INFO |     202301: 32 filas OK
+2026-04-05 16:58:46,040 | INFO |     202302: 29 filas OK
+2026-04-05 16:58:52,141 | INFO |     202304: 31 filas OK
+2026-04-05 16:58:58,218 | INFO |     202305: 32 filas OK
+2026-04-05 16:59:04,297 | INFO |     202306: 31 filas OK
+2026-04-05 16:59:10,372 | INFO |     202307: 9 filas OK
+2026-04-05 16:59:16,443 | INFO |     202308: 6 filas OK
+2026-04-05 16:59:22,491 | INFO |     202309: 3 filas OK
+2026-04-05 16:59:28,551 | INFO |     202310: 2 filas OK
+2026-04-05 16:59:34,620 | INFO |     202311: 5 filas OK
+2026-04-05 16:59:40,673 | INFO |     202312: 3 filas OK
+2026-04-05 16:59:40,681 | INFO |   GUARDADO: loreto_La_Libertad_HID_HLM.csv (183 filas)
+2026-04-05 16:59:40,682 | INFO | 
+[21/66] Bellavista HID HLM
+2026-04-05 16:59:55,821 | INFO |   Meses en rango: 12/60
+2026-04-05 17:00:01,900 | INFO |     202301: 32 filas OK
+2026-04-05 17:00:07,975 | INFO |     202302: 29 filas OK
+2026-04-05 17:00:14,067 | INFO |     202303: 32 filas OK
+2026-04-05 17:00:20,149 | INFO |     202304: 31 filas OK
+2026-04-05 17:00:26,216 | INFO |     202305: 7 filas OK
+2026-04-05 17:00:32,305 | INFO |     202306: 31 filas OK
+2026-04-05 17:00:38,402 | INFO |     202307: 32 filas OK
+2026-04-05 17:00:44,496 | INFO |     202308: 6 filas OK
+2026-04-05 17:00:50,570 | INFO |     202309: 10 filas OK
+2026-04-05 17:00:56,652 | INFO |     202310: 2 filas OK
+2026-04-05 17:01:02,721 | INFO |     202311: 2 filas OK
+2026-04-05 17:01:08,774 | INFO |     202312: 3 filas OK
+2026-04-05 17:01:08,794 | INFO |   GUARDADO: loreto_Bellavista_HID_HLM.csv (217 filas)
+2026-04-05 17:01:08,794 | INFO | 
+[22/66] Santa Clotilde MET CO
+2026-04-05 17:01:23,857 | INFO |   Meses en rango: 9/60
+2026-04-05 17:01:29,947 | INFO |     202304: 31 filas OK
+2026-04-05 17:01:35,998 | INFO |     202305: 1 filas OK
+2026-04-05 17:01:42,082 | INFO |     202306: 31 filas OK
+2026-04-05 17:01:48,183 | INFO |     202307: 32 filas OK
+2026-04-05 17:01:54,257 | INFO |     202308: 32 filas OK
+2026-04-05 17:02:00,326 | INFO |     202309: 31 filas OK
+2026-04-05 17:02:06,411 | INFO |     202310: 32 filas OK
+2026-04-05 17:02:12,490 | INFO |     202311: 31 filas OK
+2026-04-05 17:02:18,843 | INFO |     202312: 32 filas OK
+2026-04-05 17:02:18,850 | INFO |   GUARDADO: loreto_Santa_Clotilde_MET_CO.csv (253 filas)
+2026-04-05 17:02:18,850 | INFO | 
+[23/66] Santa Clotilde HID HLM
+2026-04-05 17:02:34,030 | INFO |   Meses en rango: 9/60
+2026-04-05 17:02:40,099 | INFO |     202304: 31 filas OK
+2026-04-05 17:02:46,150 | INFO |     202305: 1 filas OK
+2026-04-05 17:02:52,232 | INFO |     202306: 31 filas OK
+2026-04-05 17:02:58,313 | INFO |     202307: 32 filas OK
+2026-04-05 17:03:04,381 | INFO |     202308: 32 filas OK
+2026-04-05 17:03:10,451 | INFO |     202309: 31 filas OK
+2026-04-05 17:03:16,519 | INFO |     202310: 32 filas OK
+2026-04-05 17:03:22,588 | INFO |     202311: 31 filas OK
+2026-04-05 17:03:28,655 | INFO |     202312: 32 filas OK
+2026-04-05 17:03:28,659 | INFO |   GUARDADO: loreto_Santa_Clotilde_HID_HLM.csv (253 filas)
+2026-04-05 17:03:28,659 | INFO | 
+[24/66] Enapu Peru HID HLM
+2026-04-05 17:03:43,648 | INFO |   Meses en rango: 1/60
+2026-04-05 17:03:49,698 | INFO |     202308: 1 filas OK
+2026-04-05 17:03:49,704 | INFO |   GUARDADO: loreto_Enapu_Peru_HID_HLM.csv (1 filas)
+2026-04-05 17:03:49,705 | INFO | 
+[25/66] Santo Tomas Punchana HID HLM
+2026-04-05 17:04:04,771 | INFO |   Meses en rango: 5/60
+2026-04-05 17:04:10,819 | INFO |     202308: 1 filas OK
+2026-04-05 17:04:16,872 | INFO |     202309: 3 filas OK
+2026-04-05 17:04:22,944 | INFO |     202310: 32 filas OK
+2026-04-05 17:04:29,028 | INFO |     202311: 31 filas OK
+2026-04-05 17:04:35,095 | INFO |     202312: 32 filas OK
+2026-04-05 17:04:35,110 | INFO |   GUARDADO: loreto_Santo_Tomas_Punchana_HID_HLM.csv (99 filas)
+2026-04-05 17:04:35,113 | INFO | 
+[26/66] Shanusi MET CO
+2026-04-05 17:04:50,199 | INFO |   Meses en rango: 12/60
+2026-04-05 17:04:56,291 | INFO |     202301: 32 filas OK
+2026-04-05 17:05:02,385 | INFO |     202302: 29 filas OK
+2026-04-05 17:05:08,478 | INFO |     202303: 32 filas OK
+2026-04-05 17:05:14,584 | INFO |     202304: 31 filas OK
+2026-04-05 17:05:20,678 | INFO |     202305: 32 filas OK
+2026-04-05 17:05:26,787 | INFO |     202306: 31 filas OK
+2026-04-05 17:05:32,880 | INFO |     202307: 32 filas OK
+2026-04-05 17:05:38,979 | INFO |     202308: 32 filas OK
+2026-04-05 17:05:45,070 | INFO |     202309: 31 filas OK
+2026-04-05 17:05:51,166 | INFO |     202310: 32 filas OK
+2026-04-05 17:05:57,273 | INFO |     202311: 31 filas OK
+2026-04-05 17:06:03,371 | INFO |     202312: 32 filas OK
+2026-04-05 17:06:03,380 | INFO |   GUARDADO: loreto_Shanusi_MET_CO.csv (377 filas)
+2026-04-05 17:06:03,381 | INFO | 
+[27/66] Lagunas MET PLU
+2026-04-05 17:06:18,596 | INFO |   Meses en rango: 12/60
+2026-04-05 17:06:24,675 | INFO |     202301: 32 filas OK
+2026-04-05 17:06:30,761 | INFO |     202302: 29 filas OK
+2026-04-05 17:06:36,843 | INFO |     202303: 32 filas OK
+2026-04-05 17:06:42,936 | INFO |     202304: 31 filas OK
+2026-04-05 17:06:49,005 | INFO |     202305: 2 filas OK
+2026-04-05 17:06:55,077 | INFO |     202306: 4 filas OK
+2026-04-05 17:07:01,134 | INFO |     202307: 2 filas OK
+2026-04-05 17:07:07,228 | INFO |     202308: 32 filas OK
+2026-04-05 17:07:13,305 | INFO |     202309: 31 filas OK
+2026-04-05 17:07:19,382 | INFO |     202310: 32 filas OK
+2026-04-05 17:07:25,481 | INFO |     202311: 31 filas OK
+2026-04-05 17:07:31,627 | INFO |     202312: 32 filas OK
+2026-04-05 17:07:31,632 | INFO |   GUARDADO: loreto_Lagunas_MET_PLU.csv (290 filas)
+2026-04-05 17:07:31,633 | INFO | 
+[28/66] Borja HID HLM
+2026-04-05 17:07:46,888 | INFO |   Meses en rango: 12/60
+2026-04-05 17:08:59,459 | INFO |   Sin datos: Borja HID HLM
+2026-04-05 17:08:59,459 | INFO | 
+[29/66] San Regis MET PE
+2026-04-05 17:09:14,702 | INFO |   Meses en rango: 12/60
+2026-04-05 17:09:20,796 | INFO |     202301: 32 filas OK
+2026-04-05 17:09:26,887 | INFO |     202302: 29 filas OK
+2026-04-05 17:09:32,983 | INFO |     202303: 32 filas OK
+2026-04-05 17:09:39,079 | INFO |     202304: 31 filas OK
+2026-04-05 17:09:45,184 | INFO |     202305: 32 filas OK
+2026-04-05 17:09:51,282 | INFO |     202306: 31 filas OK
+2026-04-05 17:09:57,384 | INFO |     202307: 32 filas OK
+2026-04-05 17:10:03,478 | INFO |     202308: 32 filas OK
+2026-04-05 17:10:09,587 | INFO |     202309: 31 filas OK
+2026-04-05 17:10:15,684 | INFO |     202310: 32 filas OK
+2026-04-05 17:10:21,790 | INFO |     202311: 31 filas OK
+2026-04-05 17:10:27,918 | INFO |     202312: 32 filas OK
+2026-04-05 17:10:27,926 | INFO |   GUARDADO: loreto_San_Regis_MET_PE.csv (377 filas)
+2026-04-05 17:10:27,927 | INFO | 
+[30/66] San Regis HID HLM
+2026-04-05 17:10:43,064 | INFO |   Meses en rango: 12/60
+2026-04-05 17:10:49,160 | INFO |     202301: 32 filas OK
+2026-04-05 17:10:55,249 | INFO |     202302: 29 filas OK
+2026-04-05 17:11:01,348 | INFO |     202303: 32 filas OK
+2026-04-05 17:11:07,486 | INFO |     202304: 31 filas OK
+2026-04-05 17:11:13,604 | INFO |     202305: 32 filas OK
+2026-04-05 17:11:19,709 | INFO |     202306: 31 filas OK
+2026-04-05 17:11:25,815 | INFO |     202307: 32 filas OK
+2026-04-05 17:11:31,935 | INFO |     202308: 32 filas OK
+2026-04-05 17:11:38,031 | INFO |     202309: 31 filas OK
+2026-04-05 17:11:44,309 | INFO |     202310: 32 filas OK
+2026-04-05 17:11:50,420 | INFO |     202311: 31 filas OK
+2026-04-05 17:11:56,516 | INFO |     202312: 32 filas OK
+2026-04-05 17:11:56,523 | INFO |   GUARDADO: loreto_San_Regis_HID_HLM.csv (377 filas)
+2026-04-05 17:11:56,523 | INFO | 
+[31/66] Nauta HID HLM
+2026-04-05 17:12:11,697 | INFO |   Meses en rango: 5/60
+2026-04-05 17:12:17,772 | INFO |     202308: 32 filas OK
+2026-04-05 17:12:23,862 | INFO |     202309: 31 filas OK
+2026-04-05 17:12:29,933 | INFO |     202310: 32 filas OK
+2026-04-05 17:12:36,022 | INFO |     202311: 31 filas OK
+2026-04-05 17:12:42,100 | INFO |     202312: 32 filas OK
+2026-04-05 17:12:42,116 | INFO |   GUARDADO: loreto_Nauta_HID_HLM.csv (158 filas)
+2026-04-05 17:12:42,116 | INFO | 
+[32/66] Santa Rita De Castilla MET PE
+2026-04-05 17:12:57,264 | INFO |   Meses en rango: 9/60
+2026-04-05 17:13:03,330 | INFO |     202304: 31 filas OK
+2026-04-05 17:13:09,392 | INFO |     202305: 1 filas OK
+2026-04-05 17:13:15,464 | INFO |     202306: 31 filas OK
+2026-04-05 17:13:21,535 | INFO |     202307: 32 filas OK
+2026-04-05 17:13:27,621 | INFO |     202308: 32 filas OK
+2026-04-05 17:13:33,714 | INFO |     202309: 31 filas OK
+2026-04-05 17:13:39,798 | INFO |     202310: 32 filas OK
+2026-04-05 17:13:45,867 | INFO |     202311: 31 filas OK
+2026-04-05 17:13:51,946 | INFO |     202312: 32 filas OK
+2026-04-05 17:13:51,952 | INFO |   GUARDADO: loreto_Santa_Rita_De_Castilla_MET_PE.csv (253 filas)
+2026-04-05 17:13:51,953 | INFO | 
+[33/66] Santa Rosa MET PLU
+2026-04-05 17:14:07,187 | INFO |   Meses en rango: 9/60
+2026-04-05 17:14:13,261 | INFO |     202304: 31 filas OK
+2026-04-05 17:14:19,317 | INFO |     202305: 1 filas OK
+2026-04-05 17:14:25,388 | INFO |     202306: 31 filas OK
+2026-04-05 17:14:31,459 | INFO |     202307: 32 filas OK
+2026-04-05 17:14:37,528 | INFO |     202308: 32 filas OK
+2026-04-05 17:14:43,602 | INFO |     202309: 31 filas OK
+2026-04-05 17:14:49,688 | INFO |     202310: 32 filas OK
+2026-04-05 17:14:55,758 | INFO |     202311: 31 filas OK
+2026-04-05 17:15:01,838 | INFO |     202312: 32 filas OK
+2026-04-05 17:15:01,844 | INFO |   GUARDADO: loreto_Santa_Rosa_MET_PLU.csv (253 filas)
+2026-04-05 17:15:01,844 | INFO | 
+[34/66] Santa Rosa HID HLM
+2026-04-05 17:15:17,132 | INFO |   Meses en rango: 9/60
+2026-04-05 17:15:23,207 | INFO |     202304: 31 filas OK
+2026-04-05 17:15:29,273 | INFO |     202305: 1 filas OK
+2026-04-05 17:15:35,358 | INFO |     202306: 31 filas OK
+2026-04-05 17:15:41,428 | INFO |     202307: 32 filas OK
+2026-04-05 17:15:47,497 | INFO |     202308: 32 filas OK
+2026-04-05 17:15:53,577 | INFO |     202309: 31 filas OK
+2026-04-05 17:15:59,656 | INFO |     202310: 32 filas OK
+2026-04-05 17:16:05,744 | INFO |     202311: 31 filas OK
+2026-04-05 17:16:11,812 | INFO |     202312: 32 filas OK
+2026-04-05 17:16:11,817 | INFO |   GUARDADO: loreto_Santa_Rosa_HID_HLM.csv (253 filas)
+2026-04-05 17:16:11,817 | INFO | 
+[35/66] Puerto Alegria HID HLM
+2026-04-05 17:16:26,927 | INFO |   Meses en rango: 5/60
+2026-04-05 17:16:32,979 | INFO |     202308: 1 filas OK
+2026-04-05 17:16:39,061 | INFO |     202309: 31 filas OK
+2026-04-05 17:16:45,125 | INFO |     202310: 32 filas OK
+2026-04-05 17:16:51,201 | INFO |     202311: 31 filas OK
+2026-04-05 17:16:57,284 | INFO |     202312: 32 filas OK
+2026-04-05 17:16:57,292 | INFO |   GUARDADO: loreto_Puerto_Alegria_HID_HLM.csv (127 filas)
+2026-04-05 17:16:57,292 | INFO | 
+[36/66] Requena MET CO
+2026-04-05 17:17:12,256 | INFO |   Meses en rango: 12/60
+2026-04-05 17:17:18,369 | INFO |     202301: 32 filas OK
+2026-04-05 17:17:24,479 | INFO |     202302: 29 filas OK
+2026-04-05 17:17:30,575 | INFO |     202303: 32 filas OK
+2026-04-05 17:17:36,709 | INFO |     202304: 31 filas OK
+2026-04-05 17:17:42,853 | INFO |     202305: 32 filas OK
+2026-04-05 17:17:49,152 | INFO |     202306: 31 filas OK
+2026-04-05 17:17:55,243 | INFO |     202307: 32 filas OK
+2026-04-05 17:18:01,370 | INFO |     202308: 32 filas OK
+2026-04-05 17:18:07,465 | INFO |     202309: 31 filas OK
+2026-04-05 17:18:13,560 | INFO |     202310: 32 filas OK
+2026-04-05 17:18:19,659 | INFO |     202311: 31 filas OK
+2026-04-05 17:18:25,772 | INFO |     202312: 32 filas OK
+2026-04-05 17:18:25,789 | INFO |   GUARDADO: loreto_Requena_MET_CO.csv (377 filas)
+2026-04-05 17:18:25,790 | INFO | 
+[37/66] Requena HID HLM
+2026-04-05 17:18:41,093 | INFO |   Meses en rango: 12/60
+2026-04-05 17:18:47,200 | INFO |     202301: 32 filas OK
+2026-04-05 17:18:53,296 | INFO |     202302: 29 filas OK
+2026-04-05 17:18:59,402 | INFO |     202303: 32 filas OK
+2026-04-05 17:19:05,529 | INFO |     202304: 31 filas OK
+2026-04-05 17:19:11,626 | INFO |     202305: 32 filas OK
+2026-04-05 17:19:17,738 | INFO |     202306: 31 filas OK
+2026-04-05 17:19:23,856 | INFO |     202307: 32 filas OK
+2026-04-05 17:19:29,980 | INFO |     202308: 32 filas OK
+2026-04-05 17:19:36,073 | INFO |     202309: 31 filas OK
+2026-04-05 17:19:42,180 | INFO |     202310: 32 filas OK
+2026-04-05 17:19:48,272 | INFO |     202311: 31 filas OK
+2026-04-05 17:19:54,384 | INFO |     202312: 32 filas OK
+2026-04-05 17:19:54,389 | INFO |   GUARDADO: loreto_Requena_HID_HLM.csv (377 filas)
+2026-04-05 17:19:54,389 | INFO | 
+[38/66] Flor De Punga MET PE
+2026-04-05 17:20:10,414 | INFO |   Meses en rango: 12/60
+2026-04-05 17:20:16,508 | INFO |     202301: 32 filas OK
+2026-04-05 17:20:22,611 | INFO |     202302: 29 filas OK
+2026-04-05 17:20:28,713 | INFO |     202303: 32 filas OK
+2026-04-05 17:20:34,807 | INFO |     202304: 31 filas OK
+2026-04-05 17:20:41,013 | INFO |     202305: 32 filas OK
+2026-04-05 17:20:47,106 | INFO |     202306: 31 filas OK
+2026-04-05 17:20:53,210 | INFO |     202307: 32 filas OK
+2026-04-05 17:20:59,306 | INFO |     202308: 32 filas OK
+2026-04-05 17:21:05,403 | INFO |     202309: 31 filas OK
+2026-04-05 17:21:11,502 | INFO |     202310: 32 filas OK
+2026-04-05 17:21:17,626 | INFO |     202311: 31 filas OK
+2026-04-05 17:21:23,717 | INFO |     202312: 32 filas OK
+2026-04-05 17:21:23,733 | INFO |   GUARDADO: loreto_Flor_De_Punga_MET_PE.csv (377 filas)
+2026-04-05 17:21:23,733 | INFO | 
+[39/66] Flor De Punga HID HLM
+2026-04-05 17:21:38,975 | INFO |   Meses en rango: 12/60
+2026-04-05 17:21:45,069 | INFO |     202301: 32 filas OK
+2026-04-05 17:21:51,159 | INFO |     202302: 29 filas OK
+2026-04-05 17:21:57,256 | INFO |     202303: 32 filas OK
+2026-04-05 17:22:03,349 | INFO |     202304: 31 filas OK
+2026-04-05 17:22:09,453 | INFO |     202305: 32 filas OK
+2026-04-05 17:22:15,545 | INFO |     202306: 31 filas OK
+2026-04-05 17:22:21,639 | INFO |     202307: 32 filas OK
+2026-04-05 17:22:27,735 | INFO |     202308: 32 filas OK
+2026-04-05 17:22:33,829 | INFO |     202309: 31 filas OK
+2026-04-05 17:22:39,922 | INFO |     202310: 32 filas OK
+2026-04-05 17:22:46,038 | INFO |     202311: 31 filas OK
+2026-04-05 17:22:52,132 | INFO |     202312: 32 filas OK
+2026-04-05 17:22:52,150 | INFO |   GUARDADO: loreto_Flor_De_Punga_HID_HLM.csv (377 filas)
+2026-04-05 17:22:52,150 | INFO | 
+[40/66] Tamanco MET PLU
+2026-04-05 17:23:07,349 | INFO |   Meses en rango: 3/60
+2026-04-05 17:23:13,410 | INFO |     202301: 2 filas OK
+2026-04-05 17:23:19,465 | INFO |     202302: 2 filas OK
+2026-04-05 17:23:25,519 | INFO |     202303: 2 filas OK
+2026-04-05 17:23:25,539 | INFO |   GUARDADO: loreto_Tamanco_MET_PLU.csv (6 filas)
+2026-04-05 17:23:25,539 | INFO | 
+[41/66] Bretaña MET PE
+2026-04-05 17:23:41,143 | INFO |   Meses en rango: 2/60
+2026-04-05 17:23:47,240 | INFO |     202311: 31 filas OK
+2026-04-05 17:23:53,431 | INFO |     202312: 32 filas OK
+2026-04-05 17:23:53,448 | INFO |   GUARDADO: loreto_Bretaña_MET_PE.csv (63 filas)
+2026-04-05 17:23:53,448 | INFO | 
+[42/66] Bagazan MET PE
+2026-04-05 17:24:08,559 | INFO |   Meses en rango: 12/60
+2026-04-05 17:24:14,681 | INFO |     202301: 32 filas OK
+2026-04-05 17:24:20,782 | INFO |     202302: 29 filas OK
+2026-04-05 17:24:26,881 | INFO |     202303: 32 filas OK
+2026-04-05 17:24:32,991 | INFO |     202304: 31 filas OK
+2026-04-05 17:24:39,103 | INFO |     202305: 32 filas OK
+2026-04-05 17:24:45,209 | INFO |     202306: 31 filas OK
+2026-04-05 17:24:51,304 | INFO |     202307: 32 filas OK
+2026-04-05 17:24:57,397 | INFO |     202308: 32 filas OK
+2026-04-05 17:25:03,489 | INFO |     202309: 31 filas OK
+2026-04-05 17:25:09,619 | INFO |     202310: 32 filas OK
+2026-04-05 17:25:15,719 | INFO |     202311: 31 filas OK
+2026-04-05 17:25:21,858 | INFO |     202312: 32 filas OK
+2026-04-05 17:25:21,865 | INFO |   GUARDADO: loreto_Bagazan_MET_PE.csv (377 filas)
+2026-04-05 17:25:21,865 | INFO | 
+[43/66] Genaro Herrera HID HLM
+2026-04-05 17:25:37,309 | INFO |   Meses en rango: 5/60
+2026-04-05 17:25:43,377 | INFO |     202308: 32 filas OK
+2026-04-05 17:25:49,447 | INFO |     202309: 31 filas OK
+2026-04-05 17:25:55,515 | INFO |     202310: 32 filas OK
+2026-04-05 17:26:01,599 | INFO |     202311: 31 filas OK
+2026-04-05 17:26:07,672 | INFO |     202312: 32 filas OK
+2026-04-05 17:26:07,679 | INFO |   GUARDADO: loreto_Genaro_Herrera_HID_HLM.csv (158 filas)
+2026-04-05 17:26:07,679 | INFO | 
+[44/66] Contamana MET CO
+2026-04-05 17:26:22,801 | INFO |   Meses en rango: 12/60
+2026-04-05 17:26:28,901 | INFO |     202301: 32 filas OK
+2026-04-05 17:26:35,001 | INFO |     202302: 29 filas OK
+2026-04-05 17:26:41,093 | INFO |     202303: 32 filas OK
+2026-04-05 17:26:47,186 | INFO |     202304: 31 filas OK
+2026-04-05 17:26:53,280 | INFO |     202305: 32 filas OK
+2026-04-05 17:26:59,382 | INFO |     202306: 31 filas OK
+2026-04-05 17:27:05,477 | INFO |     202307: 32 filas OK
+2026-04-05 17:27:11,583 | INFO |     202308: 32 filas OK
+2026-04-05 17:27:17,901 | INFO |     202309: 31 filas OK
+2026-04-05 17:27:23,997 | INFO |     202310: 32 filas OK
+2026-04-05 17:27:30,112 | INFO |     202311: 31 filas OK
+2026-04-05 17:27:36,211 | INFO |     202312: 32 filas OK
+2026-04-05 17:27:36,216 | INFO |   GUARDADO: loreto_Contamana_MET_CO.csv (377 filas)
+2026-04-05 17:27:36,217 | INFO | 
+[45/66] Contamana HID HLM
+2026-04-05 17:27:51,209 | INFO |   Meses en rango: 12/60
+2026-04-05 17:27:57,309 | INFO |     202301: 32 filas OK
+2026-04-05 17:28:03,398 | INFO |     202302: 29 filas OK
+2026-04-05 17:28:09,494 | INFO |     202303: 32 filas OK
+2026-04-05 17:28:15,585 | INFO |     202304: 31 filas OK
+2026-04-05 17:28:21,694 | INFO |     202305: 32 filas OK
+2026-04-05 17:28:27,783 | INFO |     202306: 31 filas OK
+2026-04-05 17:28:33,880 | INFO |     202307: 32 filas OK
+2026-04-05 17:28:39,985 | INFO |     202308: 32 filas OK
+2026-04-05 17:28:46,083 | INFO |     202309: 31 filas OK
+2026-04-05 17:28:52,175 | INFO |     202310: 32 filas OK
+2026-04-05 17:28:58,281 | INFO |     202311: 31 filas OK
+2026-04-05 17:29:04,401 | INFO |     202312: 32 filas OK
+2026-04-05 17:29:04,409 | INFO |   GUARDADO: loreto_Contamana_HID_HLM.csv (377 filas)
+2026-04-05 17:29:04,409 | INFO | 
+[46/66] Puerto Almendra MET CO
+2026-04-05 17:29:19,516 | INFO |   Meses en rango: 5/60
+2026-04-05 17:29:25,578 | INFO |     202308: 1 filas OK
+2026-04-05 17:29:31,648 | INFO |     202309: 31 filas OK
+2026-04-05 17:29:37,721 | INFO |     202310: 32 filas OK
+2026-04-05 17:29:43,816 | INFO |     202311: 31 filas OK
+2026-04-05 17:29:49,909 | INFO |     202312: 32 filas OK
+2026-04-05 17:29:49,918 | INFO |   GUARDADO: loreto_Puerto_Almendra_MET_CO.csv (127 filas)
+2026-04-05 17:29:49,918 | INFO | 
+[47/66] Tamshiyacu MET CO
+2026-04-05 17:30:05,847 | INFO |   Meses en rango: 5/94
+2026-04-05 17:30:11,940 | INFO |     202301: 1 filas OK
+2026-04-05 17:30:18,013 | INFO |     202308: 5 filas OK
+2026-04-05 17:30:24,121 | INFO |     202310: 20 filas OK
+2026-04-05 17:30:30,231 | INFO |     202311: 32 filas OK
+2026-04-05 17:30:36,378 | INFO |     202312: 31 filas OK
+2026-04-05 17:30:36,622 | INFO |   GUARDADO: loreto_Tamshiyacu_MET_CO.csv (89 filas)
+2026-04-05 17:30:36,622 | INFO | 
+[48/66] Tamshiyacu HID HLM
+2026-04-05 17:30:52,122 | INFO |   Meses en rango: 5/94
+2026-04-05 17:30:58,177 | INFO |     202301: 1 filas OK
+2026-04-05 17:31:04,236 | INFO |     202308: 5 filas OK
+2026-04-05 17:31:10,331 | INFO |     202310: 20 filas OK
+2026-04-05 17:31:16,806 | INFO |     202311: 32 filas OK
+2026-04-05 17:31:22,897 | INFO |     202312: 31 filas OK
+2026-04-05 17:31:22,911 | INFO |   GUARDADO: loreto_Tamshiyacu_HID_HLM.csv (89 filas)
+2026-04-05 17:31:22,911 | INFO | 
+[49/66] Francisco Orellana MET CO
+2026-04-05 17:31:38,537 | INFO |   Meses en rango: 4/97
+2026-04-05 17:31:44,652 | INFO |     202301: 33 filas OK
+2026-04-05 17:31:50,749 | INFO |     202302: 30 filas OK
+2026-04-05 17:31:56,856 | INFO |     202303: 32 filas OK
+2026-04-05 17:32:02,954 | INFO |     202304: 30 filas OK
+2026-04-05 17:32:02,965 | INFO |   GUARDADO: loreto_Francisco_Orellana_MET_CO.csv (125 filas)
+2026-04-05 17:32:02,966 | INFO | 
+[50/66] Mazan MET CP
+2026-04-05 17:32:18,606 | INFO |   Meses en rango: 12/112
+2026-04-05 17:32:24,737 | INFO |     202301: 32 filas OK
+2026-04-05 17:32:30,847 | INFO |     202302: 29 filas OK
+2026-04-05 17:32:36,960 | INFO |     202303: 33 filas OK
+2026-04-05 17:32:43,073 | INFO |     202304: 31 filas OK
+2026-04-05 17:32:49,187 | INFO |     202305: 31 filas OK
+2026-04-05 17:32:55,293 | INFO |     202306: 30 filas OK
+2026-04-05 17:33:01,535 | INFO |     202307: 32 filas OK
+2026-04-05 17:33:07,653 | INFO |     202308: 31 filas OK
+2026-04-05 17:33:13,770 | INFO |     202309: 27 filas OK
+2026-04-05 17:33:19,877 | INFO |     202310: 32 filas OK
+2026-04-05 17:33:25,992 | INFO |     202311: 31 filas OK
+2026-04-05 17:33:32,087 | INFO |     202312: 28 filas OK
+2026-04-05 17:33:32,113 | INFO |   GUARDADO: loreto_Mazan_MET_CP.csv (367 filas)
+2026-04-05 17:33:32,113 | INFO | 
+[51/66] Punchana MET PE
+2026-04-05 17:33:48,081 | INFO |   Meses en rango: 5/60
+2026-04-05 17:33:54,138 | INFO |     202308: 1 filas OK
+2026-04-05 17:34:00,211 | INFO |     202309: 3 filas OK
+2026-04-05 17:34:06,282 | INFO |     202310: 32 filas OK
+2026-04-05 17:34:12,369 | INFO |     202311: 31 filas OK
+2026-04-05 17:34:18,450 | INFO |     202312: 32 filas OK
+2026-04-05 17:34:18,457 | INFO |   GUARDADO: loreto_Punchana_MET_PE.csv (99 filas)
+2026-04-05 17:34:18,458 | INFO | 
+[52/66] San Ramon MET CP
+2026-04-05 17:34:33,443 | INFO |   Meses en rango: 12/60
+2026-04-05 17:34:39,537 | INFO |     202301: 32 filas OK
+2026-04-05 17:34:45,656 | INFO |     202302: 29 filas OK
+2026-04-05 17:34:51,752 | INFO |     202303: 32 filas OK
+2026-04-05 17:34:58,194 | INFO |     202304: 31 filas OK
+2026-04-05 17:35:04,291 | INFO |     202305: 32 filas OK
+2026-04-05 17:35:10,401 | INFO |     202306: 31 filas OK
+2026-04-05 17:35:16,501 | INFO |     202307: 32 filas OK
+2026-04-05 17:35:22,601 | INFO |     202308: 32 filas OK
+2026-04-05 17:35:28,716 | INFO |     202309: 31 filas OK
+2026-04-05 17:35:34,837 | INFO |     202310: 32 filas OK
+2026-04-05 17:35:41,052 | INFO |     202311: 31 filas OK
+2026-04-05 17:35:47,170 | INFO |     202312: 32 filas OK
+2026-04-05 17:35:47,184 | INFO |   GUARDADO: loreto_San_Ramon_MET_CP.csv (377 filas)
+2026-04-05 17:35:47,184 | INFO | 
+[53/66] San Lorenzo MET CO
+2026-04-05 17:36:02,464 | INFO |   Meses en rango: 12/60
+2026-04-05 17:36:08,564 | INFO |     202301: 32 filas OK
+2026-04-05 17:36:14,683 | INFO |     202302: 29 filas OK
+2026-04-05 17:36:20,781 | INFO |     202303: 32 filas OK
+2026-04-05 17:36:26,890 | INFO |     202304: 31 filas OK
+2026-04-05 17:36:33,000 | INFO |     202305: 32 filas OK
+2026-04-05 17:36:39,111 | INFO |     202306: 31 filas OK
+2026-04-05 17:36:45,208 | INFO |     202307: 32 filas OK
+2026-04-05 17:36:51,302 | INFO |     202308: 32 filas OK
+2026-04-05 17:36:57,395 | INFO |     202309: 31 filas OK
+2026-04-05 17:37:03,527 | INFO |     202310: 32 filas OK
+2026-04-05 17:37:09,627 | INFO |     202311: 31 filas OK
+2026-04-05 17:37:15,721 | INFO |     202312: 32 filas OK
+2026-04-05 17:37:15,742 | INFO |   GUARDADO: loreto_San_Lorenzo_MET_CO.csv (377 filas)
+2026-04-05 17:37:15,742 | INFO | 
+[54/66] San Lorenzo HID HLM
+2026-04-05 17:37:31,037 | INFO |   Meses en rango: 12/60
+2026-04-05 17:37:37,132 | INFO |     202301: 32 filas OK
+2026-04-05 17:37:43,460 | INFO |     202302: 29 filas OK
+2026-04-05 17:37:49,566 | INFO |     202303: 32 filas OK
+2026-04-05 17:37:55,658 | INFO |     202304: 31 filas OK
+2026-04-05 17:38:01,763 | INFO |     202305: 32 filas OK
+2026-04-05 17:38:07,879 | INFO |     202306: 31 filas OK
+2026-04-05 17:38:13,977 | INFO |     202307: 32 filas OK
+2026-04-05 17:38:20,071 | INFO |     202308: 32 filas OK
+2026-04-05 17:38:26,192 | INFO |     202309: 31 filas OK
+2026-04-05 17:38:32,293 | INFO |     202310: 32 filas OK
+2026-04-05 17:38:38,404 | INFO |     202311: 31 filas OK
+2026-04-05 17:38:44,508 | INFO |     202312: 32 filas OK
+2026-04-05 17:38:44,515 | INFO |   GUARDADO: loreto_San_Lorenzo_HID_HLM.csv (377 filas)
+2026-04-05 17:38:44,515 | INFO | 
+[55/66] Lagunas HID HLM
+2026-04-05 17:38:59,695 | INFO |   Meses en rango: 12/60
+2026-04-05 17:39:05,774 | INFO |     202301: 32 filas OK
+2026-04-05 17:39:11,853 | INFO |     202302: 29 filas OK
+2026-04-05 17:39:17,947 | INFO |     202303: 32 filas OK
+2026-04-05 17:39:24,047 | INFO |     202304: 31 filas OK
+2026-04-05 17:39:30,106 | INFO |     202305: 2 filas OK
+2026-04-05 17:39:36,163 | INFO |     202306: 4 filas OK
+2026-04-05 17:39:42,213 | INFO |     202307: 2 filas OK
+2026-04-05 17:39:48,301 | INFO |     202308: 32 filas OK
+2026-04-05 17:39:54,403 | INFO |     202309: 31 filas OK
+2026-04-05 17:40:00,485 | INFO |     202310: 32 filas OK
+2026-04-05 17:40:06,566 | INFO |     202311: 31 filas OK
+2026-04-05 17:40:12,666 | INFO |     202312: 32 filas OK
+2026-04-05 17:40:12,684 | INFO |   GUARDADO: loreto_Lagunas_HID_HLM.csv (290 filas)
+2026-04-05 17:40:12,685 | INFO | 
+[56/66] Nauta MET CO
+2026-04-05 17:40:28,769 | INFO |   Meses en rango: 5/60
+2026-04-05 17:40:34,841 | INFO |     202308: 32 filas OK
+2026-04-05 17:40:40,920 | INFO |     202309: 31 filas OK
+2026-04-05 17:40:47,002 | INFO |     202310: 32 filas OK
+2026-04-05 17:40:53,082 | INFO |     202311: 31 filas OK
+2026-04-05 17:40:59,154 | INFO |     202312: 32 filas OK
+2026-04-05 17:40:59,164 | INFO |   GUARDADO: loreto_Nauta_MET_CO.csv (158 filas)
+2026-04-05 17:40:59,165 | INFO | 
+[57/66] Caballococha MET CO
+2026-04-05 17:41:15,425 | INFO |   Meses en rango: 12/112
+2026-04-05 17:41:21,535 | INFO |     202301: 32 filas OK
+2026-04-05 17:41:27,635 | INFO |     202302: 29 filas OK
+2026-04-05 17:41:33,744 | INFO |     202303: 32 filas OK
+2026-04-05 17:41:39,838 | INFO |     202304: 31 filas OK
+2026-04-05 17:41:46,334 | INFO |     202305: 31 filas OK
+2026-04-05 17:41:52,424 | INFO |     202306: 28 filas OK
+2026-04-05 17:41:58,524 | INFO |     202307: 32 filas OK
+2026-04-05 17:42:04,630 | INFO |     202308: 32 filas OK
+2026-04-05 17:42:10,757 | INFO |     202309: 27 filas OK
+2026-04-05 17:42:16,875 | INFO |     202310: 31 filas OK
+2026-04-05 17:42:22,976 | INFO |     202311: 30 filas OK
+2026-04-05 17:42:29,092 | INFO |     202312: 29 filas OK
+2026-04-05 17:42:29,100 | INFO |   GUARDADO: loreto_Caballococha_MET_CO.csv (364 filas)
+2026-04-05 17:42:29,100 | INFO | 
+[58/66] Pebas MET CO
+2026-04-05 17:42:45,041 | INFO |   Meses en rango: 12/111
+2026-04-05 17:42:51,179 | INFO |     202301: 32 filas OK
+2026-04-05 17:42:57,282 | INFO |     202302: 29 filas OK
+2026-04-05 17:43:03,425 | INFO |     202303: 32 filas OK
+2026-04-05 17:43:09,524 | INFO |     202304: 31 filas OK
+2026-04-05 17:43:15,616 | INFO |     202305: 29 filas OK
+2026-04-05 17:43:21,707 | INFO |     202306: 30 filas OK
+2026-04-05 17:43:27,815 | INFO |     202307: 31 filas OK
+2026-04-05 17:43:33,906 | INFO |     202308: 31 filas OK
+2026-04-05 17:43:40,012 | INFO |     202309: 31 filas OK
+2026-04-05 17:43:46,112 | INFO |     202310: 32 filas OK
+2026-04-05 17:43:52,235 | INFO |     202311: 31 filas OK
+2026-04-05 17:43:58,319 | INFO |     202312: 25 filas OK
+2026-04-05 17:43:58,337 | INFO |   GUARDADO: loreto_Pebas_MET_CO.csv (364 filas)
+2026-04-05 17:43:58,337 | INFO | 
+[59/66] Genaro Herrera MET CP
+2026-04-05 17:44:13,550 | INFO |   Meses en rango: 5/60
+2026-04-05 17:44:19,617 | INFO |     202308: 32 filas OK
+2026-04-05 17:44:25,702 | INFO |     202309: 31 filas OK
+2026-04-05 17:44:31,808 | INFO |     202310: 32 filas OK
+2026-04-05 17:44:37,881 | INFO |     202311: 31 filas OK
+2026-04-05 17:44:43,978 | INFO |     202312: 32 filas OK
+2026-04-05 17:44:43,998 | INFO |   GUARDADO: loreto_Genaro_Herrera_MET_CP.csv (158 filas)
+2026-04-05 17:44:43,998 | INFO | 
+[60/66] Amazonas MET EMA
+2026-04-05 17:44:58,824 | INFO |   Meses en rango: 5/27
+2026-04-05 17:45:04,897 | INFO |     202308: 32 filas OK
+2026-04-05 17:45:10,992 | INFO |     202309: 31 filas OK
+2026-04-05 17:45:17,377 | INFO |     202310: 32 filas OK
+2026-04-05 17:45:23,447 | INFO |     202311: 31 filas OK
+2026-04-05 17:45:29,538 | INFO |     202312: 32 filas OK
+2026-04-05 17:45:29,553 | INFO |   GUARDADO: loreto_Amazonas_MET_EMA.csv (158 filas)
+2026-04-05 17:45:29,554 | INFO | 
+[61/66] Gueppi MET EMA
+2026-04-05 17:45:44,331 | INFO |   Meses en rango: 4/32
+2026-04-05 17:45:50,457 | INFO |     202309: 142 filas OK
+2026-04-05 17:45:56,879 | INFO |     202310: 738 filas OK
+2026-04-05 17:46:03,321 | INFO |     202311: 713 filas OK
+2026-04-05 17:46:09,846 | INFO |     202312: 737 filas OK
+2026-04-05 17:46:09,869 | INFO |   GUARDADO: loreto_Gueppi_MET_EMA.csv (2330 filas)
+2026-04-05 17:46:09,869 | INFO | 
+[62/66] Enapu Peru HID EHMA
+2026-04-05 17:46:25,265 | INFO |   Meses en rango: 1/60
+2026-04-05 17:46:31,318 | INFO |     202308: 1 filas OK
+2026-04-05 17:46:31,324 | INFO |   GUARDADO: loreto_Enapu_Peru_HID_EHMA.csv (1 filas)
+2026-04-05 17:46:31,325 | INFO | 
+[63/66] San Regis MET EMA
+2026-04-05 17:46:46,320 | INFO |   Meses en rango: 12/60
+2026-04-05 17:46:52,440 | INFO |     202301: 32 filas OK
+2026-04-05 17:46:58,533 | INFO |     202302: 29 filas OK
+2026-04-05 17:47:04,632 | INFO |     202303: 32 filas OK
+2026-04-05 17:47:10,731 | INFO |     202304: 31 filas OK
+2026-04-05 17:47:16,833 | INFO |     202305: 32 filas OK
+2026-04-05 17:47:22,923 | INFO |     202306: 31 filas OK
+2026-04-05 17:47:29,018 | INFO |     202307: 32 filas OK
+2026-04-05 17:47:35,119 | INFO |     202308: 32 filas OK
+2026-04-05 17:47:41,220 | INFO |     202309: 31 filas OK
+2026-04-05 17:47:47,311 | INFO |     202310: 32 filas OK
+2026-04-05 17:47:53,406 | INFO |     202311: 31 filas OK
+2026-04-05 17:47:59,502 | INFO |     202312: 32 filas OK
+2026-04-05 17:47:59,508 | INFO |   GUARDADO: loreto_San_Regis_MET_EMA.csv (377 filas)
+2026-04-05 17:47:59,508 | INFO | 
+[64/66] Caballococha MET EMA
+2026-04-05 17:48:15,215 | INFO |   Meses en rango: 12/112
+2026-04-05 17:48:21,311 | INFO |     202301: 32 filas OK
+2026-04-05 17:48:27,398 | INFO |     202302: 29 filas OK
+2026-04-05 17:48:33,508 | INFO |     202303: 32 filas OK
+2026-04-05 17:48:39,598 | INFO |     202304: 31 filas OK
+2026-04-05 17:48:45,692 | INFO |     202305: 31 filas OK
+2026-04-05 17:48:51,784 | INFO |     202306: 28 filas OK
+2026-04-05 17:48:57,922 | INFO |     202307: 32 filas OK
+2026-04-05 17:49:04,024 | INFO |     202308: 32 filas OK
+2026-04-05 17:49:10,126 | INFO |     202309: 27 filas OK
+2026-04-05 17:49:16,681 | INFO |     202310: 31 filas OK
+2026-04-05 17:49:22,790 | INFO |     202311: 30 filas OK
+2026-04-05 17:49:28,883 | INFO |     202312: 29 filas OK
+2026-04-05 17:49:28,890 | INFO |   GUARDADO: loreto_Caballococha_MET_EMA.csv (364 filas)
+2026-04-05 17:49:28,890 | INFO | 
+[65/66] Pebas MET EAMA
+2026-04-05 17:49:44,359 | INFO |   Meses en rango: 12/111
+2026-04-05 17:49:50,456 | INFO |     202301: 32 filas OK
+2026-04-05 17:49:56,559 | INFO |     202302: 29 filas OK
+2026-04-05 17:50:02,659 | INFO |     202303: 32 filas OK
+2026-04-05 17:50:08,754 | INFO |     202304: 31 filas OK
+2026-04-05 17:50:14,852 | INFO |     202305: 29 filas OK
+2026-04-05 17:50:20,950 | INFO |     202306: 30 filas OK
+2026-04-05 17:50:27,055 | INFO |     202307: 31 filas OK
+2026-04-05 17:50:33,172 | INFO |     202308: 31 filas OK
+2026-04-05 17:50:39,277 | INFO |     202309: 31 filas OK
+2026-04-05 17:50:45,376 | INFO |     202310: 32 filas OK
+2026-04-05 17:50:51,495 | INFO |     202311: 31 filas OK
+2026-04-05 17:50:57,584 | INFO |     202312: 25 filas OK
+2026-04-05 17:50:57,592 | INFO |   GUARDADO: loreto_Pebas_MET_EAMA.csv (364 filas)
+2026-04-05 17:50:57,593 | INFO | 
+[66/66] Contamana MET EAMA
+2026-04-05 17:51:12,271 | INFO |   Meses en rango: 12/60
+2026-04-05 17:51:18,385 | INFO |     202301: 32 filas OK
+2026-04-05 17:51:24,482 | INFO |     202302: 29 filas OK
+2026-04-05 17:51:30,594 | INFO |     202303: 32 filas OK
+2026-04-05 17:51:36,691 | INFO |     202304: 31 filas OK
+2026-04-05 17:51:42,802 | INFO |     202305: 32 filas OK
+2026-04-05 17:51:48,906 | INFO |     202306: 31 filas OK
+2026-04-05 17:51:55,026 | INFO |     202307: 32 filas OK
+2026-04-05 17:52:01,269 | INFO |     202308: 32 filas OK
+2026-04-05 17:52:07,360 | INFO |     202309: 31 filas OK
+2026-04-05 17:52:13,458 | INFO |     202310: 32 filas OK
+2026-04-05 17:52:19,550 | INFO |     202311: 31 filas OK
+2026-04-05 17:52:25,654 | INFO |     202312: 32 filas OK
+2026-04-05 17:52:25,673 | INFO |   GUARDADO: loreto_Contamana_MET_EAMA.csv (377 filas)
+2026-04-05 17:52:25,874 | INFO | 
+CONSOLIDADO guardado: data\processed\CONSOLIDADO_loreto.csv
+2026-04-05 17:52:25,874 | INFO | Total filas: 18185
+2026-04-05 17:52:25,875 | INFO | 
+FIN — 64/66 estaciones con datos
+2026-04-05 22:18:57,715 | INFO | Meses objetivo: ['202301', '202302', '202303', '202304', '202305', '202306', '202307', '202308', '202309', '202310', '202311', '202312']
+2026-04-05 22:18:57,726 | INFO | ====== WebDriver manager ======
+2026-04-05 22:18:58,840 | INFO | Get LATEST chromedriver version for google-chrome
+2026-04-05 22:18:58,948 | INFO | Get LATEST chromedriver version for google-chrome
+2026-04-05 22:18:59,008 | INFO | Driver [C:\Users\Wilbert_k\.wdm\drivers\chromedriver\win64\146.0.7680.165\chromedriver-win32/chromedriver.exe] found in cache
+2026-04-05 22:19:13,202 | INFO | Estaciones unicas encontradas: 66
+2026-04-05 22:19:13,202 | INFO | 
+[1/66] Amazonas HID HLM
+2026-04-05 22:19:28,134 | INFO |   Meses en rango: 5/27
+2026-04-05 22:19:35,910 | INFO |     202308: 32 filas OK
+2026-04-05 22:19:41,986 | INFO |     202309: 31 filas OK
+2026-04-05 22:19:48,050 | INFO |     202310: 32 filas OK
+2026-04-05 22:19:54,112 | INFO |     202311: 31 filas OK
+2026-04-05 22:20:00,181 | INFO |     202312: 32 filas OK
+2026-04-05 22:20:00,223 | INFO |   GUARDADO: Amazonas_HID_HLM/2023.csv (158 filas)
+2026-04-05 22:20:00,224 | INFO | 
+[2/66] Moralillo MET CP
+2026-04-05 22:20:15,314 | INFO |   Meses en rango: 11/60
+2026-04-05 22:20:21,422 | INFO |     202301: 32 filas OK
+2026-04-05 22:20:27,537 | INFO |     202302: 29 filas OK
+2026-04-05 22:20:33,672 | INFO |     202303: 32 filas OK
+2026-04-05 22:20:39,778 | INFO |     202304: 31 filas OK
+2026-04-05 22:20:45,901 | INFO |     202305: 32 filas OK
+2026-04-05 22:20:52,017 | INFO |     202306: 31 filas OK
+2026-04-05 22:20:58,121 | INFO |     202307: 32 filas OK
+2026-04-05 22:21:04,221 | INFO |     202308: 32 filas OK
+2026-04-05 22:21:10,577 | INFO |     202309: 31 filas OK
+2026-04-05 22:21:16,683 | INFO |     202310: 32 filas OK
+2026-04-05 22:21:22,788 | INFO |     202311: 31 filas OK
+2026-04-05 22:21:22,874 | INFO |   GUARDADO: Moralillo_MET_CP/2023.csv (345 filas)
+2026-04-05 22:21:22,875 | INFO | 
+[3/66] San Roque MET CP
+2026-04-05 22:21:38,598 | INFO |   Meses en rango: 12/60
+2026-04-05 22:21:44,692 | INFO |     202301: 32 filas OK
+2026-04-05 22:21:50,810 | INFO |     202302: 29 filas OK
+2026-04-05 22:21:56,914 | INFO |     202303: 32 filas OK
+2026-04-05 22:22:03,039 | INFO |     202304: 31 filas OK
+2026-04-05 22:22:09,137 | INFO |     202305: 32 filas OK
+2026-04-05 22:22:15,235 | INFO |     202306: 31 filas OK
+2026-04-05 22:22:21,325 | INFO |     202307: 32 filas OK
+2026-04-05 22:22:27,507 | INFO |     202308: 32 filas OK
+2026-04-05 22:22:33,649 | INFO |     202309: 31 filas OK
+2026-04-05 22:22:39,777 | INFO |     202310: 32 filas OK
+2026-04-05 22:22:45,865 | INFO |     202311: 31 filas OK
+2026-04-05 22:22:51,960 | INFO |     202312: 32 filas OK
+2026-04-05 22:22:52,001 | INFO |   GUARDADO: San_Roque_MET_CP/2023.csv (377 filas)
+2026-04-05 22:22:52,002 | INFO | 
+[4/66] Puente Itaya HID HLM
+2026-04-05 22:23:07,137 | INFO |   Meses en rango: 5/19
+2026-04-05 22:23:13,207 | INFO |     202308: 32 filas OK
+2026-04-05 22:23:19,275 | INFO |     202309: 31 filas OK
+2026-04-05 22:23:25,362 | INFO |     202310: 32 filas OK
+2026-04-05 22:23:31,433 | INFO |     202311: 31 filas OK
+2026-04-05 22:23:37,510 | INFO |     202312: 32 filas OK
+2026-04-05 22:23:37,527 | INFO |   GUARDADO: Puente_Itaya_HID_HLM/2023.csv (158 filas)
+2026-04-05 22:23:37,529 | INFO | 
+[5/66] Puerto Almendra HID HLM
+2026-04-05 22:23:53,187 | INFO |   Meses en rango: 5/60
+2026-04-05 22:23:59,262 | INFO |     202308: 1 filas OK
+2026-04-05 22:24:05,362 | INFO |     202309: 31 filas OK
+2026-04-05 22:24:11,456 | INFO |     202310: 32 filas OK
+2026-04-05 22:24:17,550 | INFO |     202311: 31 filas OK
+2026-04-05 22:24:23,622 | INFO |     202312: 32 filas OK
+2026-04-05 22:24:23,643 | INFO |   GUARDADO: Puerto_Almendra_HID_HLM/2023.csv (127 filas)
+2026-04-05 22:24:23,645 | INFO | 
+[6/66] Seda Loreto HID HLM
+2026-04-05 22:24:39,047 | INFO |   Meses en rango: 5/60
+2026-04-05 22:24:45,130 | INFO |     202308: 32 filas OK
+2026-04-05 22:24:51,217 | INFO |     202309: 31 filas OK
+2026-04-05 22:24:57,301 | INFO |     202310: 32 filas OK
+2026-04-05 22:25:03,399 | INFO |     202311: 31 filas OK
+2026-04-05 22:25:09,480 | INFO |     202312: 32 filas OK
+2026-04-05 22:25:09,626 | INFO |   GUARDADO: Seda_Loreto_HID_HLM/2023.csv (158 filas)
+2026-04-05 22:25:09,627 | INFO | 
+[7/66] Angamos MET CO
+2026-04-05 22:25:24,967 | INFO |   Meses en rango: 12/60
+2026-04-05 22:25:31,067 | INFO |     202301: 32 filas OK
+2026-04-05 22:25:37,781 | INFO |     202302: 29 filas OK
+2026-04-05 22:25:43,881 | INFO |     202303: 32 filas OK
+2026-04-05 22:25:49,985 | INFO |     202304: 31 filas OK
+2026-04-05 22:25:56,090 | INFO |     202305: 32 filas OK
+2026-04-05 22:26:02,196 | INFO |     202306: 31 filas OK
+2026-04-05 22:26:08,290 | INFO |     202307: 32 filas OK
+2026-04-05 22:26:14,390 | INFO |     202308: 32 filas OK
+2026-04-05 22:26:20,483 | INFO |     202309: 31 filas OK
+2026-04-05 22:26:26,613 | INFO |     202310: 32 filas OK
+2026-04-05 22:26:32,755 | INFO |     202311: 31 filas OK
+2026-04-05 22:26:38,920 | INFO |     202312: 32 filas OK
+2026-04-05 22:26:39,269 | INFO |   GUARDADO: Angamos_MET_CO/2023.csv (377 filas)
+2026-04-05 22:26:39,270 | INFO | 
+[8/66] Angamos HID HLM
+2026-04-05 22:26:56,006 | INFO |   Meses en rango: 12/60
+2026-04-05 22:27:02,124 | INFO |     202301: 32 filas OK
+2026-04-05 22:27:08,225 | INFO |     202302: 29 filas OK
+2026-04-05 22:27:14,331 | INFO |     202303: 32 filas OK
+2026-04-05 22:29:24,881 | INFO | Modo: descargar TODOS los meses disponibles por estacion
+2026-04-05 22:29:24,894 | INFO | ====== WebDriver manager ======
+2026-04-05 22:29:27,534 | INFO | Get LATEST chromedriver version for google-chrome
+2026-04-05 22:29:27,644 | INFO | Get LATEST chromedriver version for google-chrome
+2026-04-05 22:29:27,716 | INFO | Driver [C:\Users\Wilbert_k\.wdm\drivers\chromedriver\win64\146.0.7680.165\chromedriver-win32/chromedriver.exe] found in cache
+2026-04-05 22:29:41,386 | INFO | Estaciones unicas encontradas: 66
+2026-04-05 22:29:41,386 | INFO | 
+[1/66] Amazonas HID HLM
+2026-04-05 22:29:56,151 | INFO |   Meses en rango: 27/27
+2026-04-05 22:30:02,226 | INFO |     202308: 32 filas OK
+2026-04-05 22:30:08,292 | INFO |     202309: 31 filas OK
+2026-04-05 22:30:14,357 | INFO |     202310: 32 filas OK
+2026-04-05 22:30:20,428 | INFO |     202311: 31 filas OK
+2026-04-05 22:30:26,531 | INFO |     202312: 32 filas OK
+2026-04-05 22:30:32,616 | INFO |     202404: 31 filas OK
+2026-04-05 22:30:38,685 | INFO |     202405: 32 filas OK
+2026-04-05 22:30:44,753 | INFO |     202406: 31 filas OK
+2026-04-05 22:30:50,820 | INFO |     202407: 32 filas OK
+2026-04-05 22:30:56,894 | INFO |     202408: 32 filas OK
+2026-04-05 22:31:02,960 | INFO |     202409: 31 filas OK
+2026-04-05 22:31:09,060 | INFO |     202410: 32 filas OK
+2026-04-05 22:31:15,133 | INFO |     202411: 31 filas OK
+2026-04-05 22:31:21,198 | INFO |     202412: 32 filas OK
+2026-04-05 22:31:27,267 | INFO |     202501: 32 filas OK
+2026-04-05 22:31:33,346 | INFO |     202502: 29 filas OK
+2026-04-05 22:31:39,430 | INFO |     202503: 32 filas OK
+2026-04-05 22:31:45,514 | INFO |     202505: 32 filas OK
+2026-04-05 22:31:51,589 | INFO |     202506: 1 filas OK
+2026-04-05 22:31:57,642 | INFO |     202507: 6 filas OK
+2026-04-05 22:32:03,734 | INFO |     202508: 31 filas OK
+2026-04-05 22:32:09,816 | INFO |     202509: 31 filas OK
+2026-04-05 22:32:15,885 | INFO |     202510: 5 filas OK
+2026-04-05 22:32:21,985 | INFO |     202511: 2 filas OK
+2026-04-05 22:32:28,056 | INFO |     202512: 7 filas OK
+2026-04-05 22:32:34,122 | INFO |     202601: 4 filas OK
+2026-04-05 22:32:40,178 | INFO |     202602: 1 filas OK
+2026-04-05 22:32:40,389 | INFO |   GUARDADO: Amazonas_HID_HLM/2023.csv (158 filas)
+2026-04-05 22:32:40,393 | INFO |   GUARDADO: Amazonas_HID_HLM/2024.csv (284 filas)
+2026-04-05 22:32:40,396 | INFO |   GUARDADO: Amazonas_HID_HLM/2025.csv (208 filas)
+2026-04-05 22:32:40,398 | INFO |   GUARDADO: Amazonas_HID_HLM/2026.csv (5 filas)
+2026-04-05 22:32:40,399 | INFO | 
+[2/66] Moralillo MET CP
+2026-04-05 22:32:56,108 | INFO |   Meses en rango: 60/60
+2026-04-05 22:33:02,222 | INFO |     201910: 32 filas OK
+2026-04-05 22:33:08,504 | INFO |     201911: 31 filas OK
+2026-04-05 22:33:14,598 | INFO |     201912: 32 filas OK
+2026-04-05 22:33:20,702 | INFO |     202001: 32 filas OK
+2026-04-05 22:33:26,814 | INFO |     202002: 30 filas OK
+2026-04-05 22:33:32,910 | INFO |     202003: 32 filas OK
+2026-04-05 22:33:39,003 | INFO |     202004: 31 filas OK
+2026-04-05 22:33:45,105 | INFO |     202005: 32 filas OK
+2026-04-05 22:33:51,203 | INFO |     202006: 31 filas OK
+2026-04-05 22:33:57,305 | INFO |     202007: 32 filas OK
+2026-04-05 22:34:03,419 | INFO |     202008: 32 filas OK
+2026-04-05 22:34:09,520 | INFO |     202009: 31 filas OK
+2026-04-05 22:34:15,635 | INFO |     202010: 32 filas OK
+2026-04-05 22:34:21,745 | INFO |     202011: 31 filas OK
+2026-04-05 22:34:27,839 | INFO |     202012: 32 filas OK
+2026-04-05 22:34:33,937 | INFO |     202106: 31 filas OK
+2026-04-05 22:34:40,041 | INFO |     202107: 32 filas OK
+2026-04-05 22:34:46,149 | INFO |     202108: 32 filas OK
+2026-04-05 22:34:52,254 | INFO |     202109: 31 filas OK
+2026-04-05 22:34:58,352 | INFO |     202110: 32 filas OK
+2026-04-05 22:35:04,452 | INFO |     202111: 31 filas OK
+2026-04-05 22:35:10,556 | INFO |     202112: 32 filas OK
+2026-04-05 22:35:16,651 | INFO |     202201: 32 filas OK
+2026-04-05 22:35:22,814 | INFO |     202202: 29 filas OK
+2026-04-05 22:35:28,908 | INFO |     202203: 32 filas OK
+2026-04-05 22:35:35,009 | INFO |     202204: 31 filas OK
+2026-04-05 22:35:41,100 | INFO |     202205: 32 filas OK
+2026-04-05 22:35:47,190 | INFO |     202206: 31 filas OK
+2026-04-05 22:35:53,293 | INFO |     202207: 32 filas OK
+2026-04-05 22:35:59,399 | INFO |     202208: 32 filas OK
+2026-04-05 22:36:05,492 | INFO |     202209: 31 filas OK
+2026-04-05 22:36:11,595 | INFO |     202210: 32 filas OK
+2026-04-05 22:36:17,683 | INFO |     202211: 31 filas OK
+2026-04-05 22:36:23,776 | INFO |     202212: 32 filas OK
+2026-04-05 22:36:29,870 | INFO |     202301: 32 filas OK
+2026-04-05 22:36:35,971 | INFO |     202302: 29 filas OK
+2026-04-05 22:36:42,083 | INFO |     202303: 32 filas OK
+2026-04-05 22:36:48,178 | INFO |     202304: 31 filas OK
+2026-04-05 22:36:54,276 | INFO |     202305: 32 filas OK
+2026-04-05 22:37:00,374 | INFO |     202306: 31 filas OK
+2026-04-05 22:37:06,467 | INFO |     202307: 32 filas OK
+2026-04-05 22:37:12,560 | INFO |     202308: 32 filas OK
+2026-04-05 22:37:18,654 | INFO |     202309: 31 filas OK
+2026-04-05 22:37:24,752 | INFO |     202310: 32 filas OK
+2026-04-05 22:37:30,842 | INFO |     202311: 31 filas OK
+2026-04-05 22:37:37,010 | INFO |     202407: 32 filas OK
+2026-04-05 22:37:43,122 | INFO |     202408: 32 filas OK
+2026-04-05 22:37:49,227 | INFO |     202409: 31 filas OK
+2026-04-05 22:37:55,325 | INFO |     202503: 32 filas OK
+2026-04-05 22:38:01,425 | INFO |     202504: 31 filas OK
+2026-04-05 22:38:07,517 | INFO |     202505: 32 filas OK
+2026-04-05 22:38:13,610 | INFO |     202506: 31 filas OK
+2026-04-05 22:38:19,709 | INFO |     202507: 32 filas OK
+2026-04-05 22:38:25,804 | INFO |     202508: 32 filas OK
+2026-04-05 22:38:31,896 | INFO |     202509: 31 filas OK
+2026-04-05 22:38:37,991 | INFO |     202510: 32 filas OK
+2026-04-05 22:38:44,082 | INFO |     202511: 31 filas OK
+2026-04-05 22:38:50,177 | INFO |     202512: 32 filas OK
+2026-04-05 22:38:56,273 | INFO |     202601: 32 filas OK
+2026-04-05 22:39:02,372 | INFO |     202602: 29 filas OK
+2026-04-05 22:39:02,464 | INFO |   GUARDADO: Moralillo_MET_CP/2019.csv (95 filas)
+2026-04-05 22:39:02,470 | INFO |   GUARDADO: Moralillo_MET_CP/2020.csv (378 filas)
+2026-04-05 22:39:02,475 | INFO |   GUARDADO: Moralillo_MET_CP/2021.csv (221 filas)
+2026-04-05 22:39:02,478 | INFO |   GUARDADO: Moralillo_MET_CP/2022.csv (377 filas)
+2026-04-05 22:39:02,482 | INFO |   GUARDADO: Moralillo_MET_CP/2023.csv (345 filas)
+2026-04-05 22:39:02,487 | INFO |   GUARDADO: Moralillo_MET_CP/2024.csv (95 filas)
+2026-04-05 22:39:02,490 | INFO |   GUARDADO: Moralillo_MET_CP/2025.csv (316 filas)
+2026-04-05 22:39:02,493 | INFO |   GUARDADO: Moralillo_MET_CP/2026.csv (61 filas)
+2026-04-05 22:39:02,493 | INFO | 
+[3/66] San Roque MET CP
+2026-04-05 22:39:17,668 | INFO |   Meses en rango: 60/60
+2026-04-05 22:39:23,769 | INFO |     202103: 32 filas OK
+2026-04-05 22:39:29,865 | INFO |     202104: 31 filas OK
+2026-04-05 22:39:35,972 | INFO |     202105: 32 filas OK
+2026-04-05 22:39:42,071 | INFO |     202106: 31 filas OK
+2026-04-05 22:39:48,172 | INFO |     202107: 32 filas OK
+2026-04-05 22:39:54,276 | INFO |     202108: 32 filas OK
+2026-04-05 22:40:00,369 | INFO |     202109: 31 filas OK
+2026-04-05 22:40:06,546 | INFO |     202110: 32 filas OK
+2026-04-05 22:40:12,639 | INFO |     202111: 31 filas OK
+2026-04-05 22:40:18,765 | INFO |     202112: 32 filas OK
+2026-04-05 22:40:24,875 | INFO |     202201: 32 filas OK
+2026-04-05 22:40:30,969 | INFO |     202202: 29 filas OK
+2026-04-05 22:40:37,064 | INFO |     202203: 32 filas OK
+2026-04-05 22:40:43,170 | INFO |     202204: 31 filas OK
+2026-04-05 22:40:49,265 | INFO |     202205: 32 filas OK
+2026-04-05 22:40:55,362 | INFO |     202206: 31 filas OK
+2026-04-05 22:41:01,460 | INFO |     202207: 32 filas OK
+2026-04-05 22:41:07,556 | INFO |     202208: 32 filas OK
+2026-04-05 22:41:13,649 | INFO |     202209: 31 filas OK
+2026-04-05 22:41:19,748 | INFO |     202210: 32 filas OK
+2026-04-05 22:41:25,843 | INFO |     202211: 31 filas OK
+2026-04-05 22:41:31,944 | INFO |     202212: 32 filas OK
+2026-04-05 22:41:38,037 | INFO |     202301: 32 filas OK
+2026-04-05 22:41:44,130 | INFO |     202302: 29 filas OK
+2026-04-05 22:41:50,226 | INFO |     202303: 32 filas OK
+2026-04-05 22:41:56,326 | INFO |     202304: 31 filas OK
+2026-04-05 22:42:02,421 | INFO |     202305: 32 filas OK
+2026-04-05 22:42:08,515 | INFO |     202306: 31 filas OK
+2026-04-05 22:42:14,609 | INFO |     202307: 32 filas OK
+2026-04-05 22:42:20,778 | INFO |     202308: 32 filas OK
+2026-04-05 22:42:26,870 | INFO |     202309: 31 filas OK
+2026-04-05 22:42:32,969 | INFO |     202310: 32 filas OK
+2026-04-05 22:42:39,070 | INFO |     202311: 31 filas OK
+2026-04-05 22:42:45,176 | INFO |     202312: 32 filas OK
+2026-04-05 22:42:51,274 | INFO |     202401: 32 filas OK
+2026-04-05 22:42:57,376 | INFO |     202402: 30 filas OK
+2026-04-05 22:43:03,470 | INFO |     202403: 32 filas OK
+2026-04-05 22:43:09,566 | INFO |     202404: 31 filas OK
+2026-04-05 22:43:15,662 | INFO |     202405: 32 filas OK
+2026-04-05 22:43:21,755 | INFO |     202406: 31 filas OK
+2026-04-05 22:43:27,855 | INFO |     202407: 32 filas OK
+2026-04-05 22:43:33,972 | INFO |     202408: 32 filas OK
+2026-04-05 22:43:40,062 | INFO |     202409: 31 filas OK
+2026-04-05 22:43:46,169 | INFO |     202410: 32 filas OK
+2026-04-05 22:43:52,268 | INFO |     202411: 31 filas OK
+2026-04-05 22:43:58,368 | INFO |     202412: 32 filas OK
+2026-04-05 22:44:04,474 | INFO |     202501: 32 filas OK
+2026-04-05 22:44:10,568 | INFO |     202502: 29 filas OK
+2026-04-05 22:44:16,663 | INFO |     202503: 32 filas OK
+2026-04-05 22:44:22,764 | INFO |     202504: 31 filas OK
+2026-04-05 22:44:28,863 | INFO |     202505: 32 filas OK
+2026-04-05 22:44:35,079 | INFO |     202506: 31 filas OK
+2026-04-05 22:44:41,194 | INFO |     202507: 32 filas OK
+2026-04-05 22:44:47,301 | INFO |     202508: 32 filas OK
+2026-04-05 22:44:53,403 | INFO |     202509: 31 filas OK
+2026-04-05 22:44:59,506 | INFO |     202510: 32 filas OK
+2026-04-05 22:45:05,608 | INFO |     202511: 31 filas OK
+2026-04-05 22:45:11,713 | INFO |     202512: 32 filas OK
+2026-04-05 22:45:17,816 | INFO |     202601: 32 filas OK
+2026-04-05 22:45:23,918 | INFO |     202602: 29 filas OK
+2026-04-05 22:45:24,016 | INFO |   GUARDADO: San_Roque_MET_CP/2021.csv (316 filas)
+2026-04-05 22:45:24,020 | INFO |   GUARDADO: San_Roque_MET_CP/2022.csv (377 filas)
+2026-04-05 22:45:24,025 | INFO |   GUARDADO: San_Roque_MET_CP/2023.csv (377 filas)
+2026-04-05 22:45:24,029 | INFO |   GUARDADO: San_Roque_MET_CP/2024.csv (378 filas)
+2026-04-05 22:45:24,031 | INFO |   GUARDADO: San_Roque_MET_CP/2025.csv (377 filas)
+2026-04-05 22:45:24,034 | INFO |   GUARDADO: San_Roque_MET_CP/2026.csv (61 filas)
+2026-04-05 22:45:24,035 | INFO | 
+[4/66] Puente Itaya HID HLM
+2026-04-05 22:45:39,150 | INFO |   Meses en rango: 19/19
+2026-04-05 22:45:45,226 | INFO |     202308: 32 filas OK
+2026-04-05 22:45:51,297 | INFO |     202309: 31 filas OK
+2026-04-05 22:45:57,371 | INFO |     202310: 32 filas OK
+2026-04-05 22:46:03,452 | INFO |     202311: 31 filas OK
+2026-04-05 22:46:09,528 | INFO |     202312: 32 filas OK
+2026-04-05 22:46:15,592 | INFO |     202402: 1 filas OK
+2026-04-05 22:46:21,665 | INFO |     202403: 32 filas OK
+2026-04-05 22:46:27,734 | INFO |     202404: 31 filas OK
+2026-04-05 22:46:33,808 | INFO |     202405: 32 filas OK
+2026-04-05 22:46:39,889 | INFO |     202406: 31 filas OK
+2026-04-05 22:46:45,964 | INFO |     202407: 32 filas OK
+2026-04-05 22:46:52,041 | INFO |     202408: 32 filas OK
+2026-04-05 22:46:58,113 | INFO |     202409: 31 filas OK
+2026-04-05 22:47:04,188 | INFO |     202410: 32 filas OK
+2026-04-05 22:47:10,263 | INFO |     202411: 31 filas OK
+2026-04-05 22:47:16,339 | INFO |     202412: 32 filas OK
+2026-04-05 22:47:22,390 | INFO |     202503: 1 filas OK
+2026-04-05 22:47:28,461 | INFO |     202504: 31 filas OK
+2026-04-05 22:47:34,533 | INFO |     202505: 32 filas OK
+2026-04-05 22:47:34,557 | INFO |   GUARDADO: Puente_Itaya_HID_HLM/2023.csv (158 filas)
+2026-04-05 22:47:34,562 | INFO |   GUARDADO: Puente_Itaya_HID_HLM/2024.csv (317 filas)
+2026-04-05 22:47:34,566 | INFO |   GUARDADO: Puente_Itaya_HID_HLM/2025.csv (64 filas)
+2026-04-05 22:47:34,567 | INFO | 
+[5/66] Puerto Almendra HID HLM
+2026-04-05 22:47:49,961 | INFO |   Meses en rango: 60/60
+2026-04-05 22:47:56,039 | INFO |     201911: 31 filas OK
+2026-04-05 22:48:02,121 | INFO |     201912: 32 filas OK
+2026-04-05 22:48:08,196 | INFO |     202001: 32 filas OK
+2026-04-05 22:48:14,265 | INFO |     202002: 30 filas OK
+2026-04-05 22:48:20,338 | INFO |     202003: 32 filas OK
+2026-04-05 22:48:26,418 | INFO |     202004: 31 filas OK
+2026-04-05 22:48:32,494 | INFO |     202005: 32 filas OK
+2026-04-05 22:48:38,563 | INFO |     202006: 31 filas OK
+2026-04-05 22:48:44,632 | INFO |     202007: 32 filas OK
+2026-04-05 22:48:50,713 | INFO |     202008: 32 filas OK
+2026-04-05 22:48:56,806 | INFO |     202009: 31 filas OK
+2026-04-05 22:49:02,884 | INFO |     202010: 32 filas OK
+2026-04-05 22:49:08,950 | INFO |     202011: 31 filas OK
+2026-04-05 22:49:15,019 | INFO |     202012: 32 filas OK
+2026-04-05 22:49:21,099 | INFO |     202101: 32 filas OK
+2026-04-05 22:49:27,176 | INFO |     202102: 29 filas OK
+2026-04-05 22:49:33,516 | INFO |     202103: 32 filas OK
+2026-04-05 22:49:39,598 | INFO |     202104: 31 filas OK
+2026-04-05 22:49:45,670 | INFO |     202105: 32 filas OK
+2026-04-05 22:49:51,746 | INFO |     202106: 31 filas OK
+2026-04-05 22:49:57,820 | INFO |     202107: 32 filas OK
+2026-04-05 22:50:03,896 | INFO |     202108: 32 filas OK
+2026-04-05 22:50:09,977 | INFO |     202109: 31 filas OK
+2026-04-05 22:50:16,050 | INFO |     202110: 32 filas OK
+2026-04-05 22:50:22,123 | INFO |     202111: 31 filas OK
+2026-04-05 22:50:28,194 | INFO |     202112: 32 filas OK
+2026-04-05 22:50:34,267 | INFO |     202201: 32 filas OK
+2026-04-05 22:50:40,347 | INFO |     202202: 29 filas OK
+2026-04-05 22:50:46,420 | INFO |     202203: 32 filas OK
+2026-04-05 22:50:52,489 | INFO |     202204: 31 filas OK
+2026-04-05 22:50:58,556 | INFO |     202205: 32 filas OK
+2026-04-05 22:51:04,630 | INFO |     202206: 31 filas OK
+2026-04-05 22:51:10,681 | INFO |     202308: 1 filas OK
+2026-04-05 22:51:16,754 | INFO |     202309: 31 filas OK
+2026-04-05 22:51:22,822 | INFO |     202310: 32 filas OK
+2026-04-05 22:51:28,891 | INFO |     202311: 31 filas OK
+2026-04-05 22:51:34,960 | INFO |     202312: 32 filas OK
+2026-04-05 22:51:41,032 | INFO |     202404: 31 filas OK
+2026-04-05 22:51:47,105 | INFO |     202405: 32 filas OK
+2026-04-05 22:51:53,177 | INFO |     202406: 31 filas OK
+2026-04-05 22:51:59,249 | INFO |     202407: 32 filas OK
+2026-04-05 22:52:05,323 | INFO |     202408: 32 filas OK
+2026-04-05 22:52:11,395 | INFO |     202409: 31 filas OK
+2026-04-05 22:52:17,464 | INFO |     202410: 32 filas OK
+2026-04-05 22:52:23,530 | INFO |     202411: 31 filas OK
+2026-04-05 22:52:29,601 | INFO |     202412: 32 filas OK
+2026-04-05 22:52:35,981 | INFO |     202501: 32 filas OK
+2026-04-05 22:52:42,067 | INFO |     202502: 29 filas OK
+2026-04-05 22:52:48,142 | INFO |     202503: 32 filas OK
+2026-04-05 22:52:54,211 | INFO |     202504: 31 filas OK
+2026-04-05 22:53:00,294 | INFO |     202505: 32 filas OK
+2026-04-05 22:53:06,389 | INFO |     202506: 31 filas OK
+2026-04-05 22:53:12,459 | INFO |     202507: 32 filas OK
+2026-04-05 22:53:18,543 | INFO |     202508: 32 filas OK
+2026-04-05 22:53:24,613 | INFO |     202509: 31 filas OK
+2026-04-05 22:53:30,692 | INFO |     202510: 32 filas OK
+2026-04-05 22:53:36,766 | INFO |     202511: 31 filas OK
+2026-04-05 22:53:42,838 | INFO |     202512: 32 filas OK
+2026-04-05 22:53:48,911 | INFO |     202601: 32 filas OK
+2026-04-05 22:53:54,979 | INFO |     202602: 29 filas OK
+2026-04-05 22:53:55,012 | INFO |   GUARDADO: Puerto_Almendra_HID_HLM/2019.csv (63 filas)
+2026-04-05 22:53:55,017 | INFO |   GUARDADO: Puerto_Almendra_HID_HLM/2020.csv (378 filas)
+2026-04-05 22:53:55,021 | INFO |   GUARDADO: Puerto_Almendra_HID_HLM/2021.csv (377 filas)
+2026-04-05 22:53:55,024 | INFO |   GUARDADO: Puerto_Almendra_HID_HLM/2022.csv (187 filas)
+2026-04-05 22:53:55,026 | INFO |   GUARDADO: Puerto_Almendra_HID_HLM/2023.csv (127 filas)
+2026-04-05 22:53:55,030 | INFO |   GUARDADO: Puerto_Almendra_HID_HLM/2024.csv (284 filas)
+2026-04-05 22:53:55,035 | INFO |   GUARDADO: Puerto_Almendra_HID_HLM/2025.csv (377 filas)
+2026-04-05 22:53:55,038 | INFO |   GUARDADO: Puerto_Almendra_HID_HLM/2026.csv (61 filas)
+2026-04-05 22:53:55,038 | INFO | 
+[6/66] Seda Loreto HID HLM
+2026-04-05 22:54:10,144 | INFO |   Meses en rango: 60/60
+2026-04-05 22:54:16,196 | INFO |     201810: 1 filas OK
+2026-04-05 22:54:22,250 | INFO |     201811: 1 filas OK
+2026-04-05 22:54:28,305 | INFO |     201812: 1 filas OK
+2026-04-05 22:54:34,356 | INFO |     201901: 1 filas OK
+2026-04-05 22:54:40,407 | INFO |     201902: 1 filas OK
+2026-04-05 22:54:46,458 | INFO |     201903: 1 filas OK
+2026-04-05 22:54:52,511 | INFO |     201904: 1 filas OK
+2026-04-05 22:54:58,564 | INFO |     201905: 1 filas OK
+2026-04-05 22:55:04,624 | INFO |     201906: 1 filas OK
+2026-04-05 22:55:10,678 | INFO |     201907: 1 filas OK
+2026-04-05 22:55:16,730 | INFO |     201908: 1 filas OK
+2026-04-05 22:55:22,790 | INFO |     201909: 1 filas OK
+2026-04-05 22:55:28,842 | INFO |     201910: 1 filas OK
+2026-04-05 22:55:34,892 | INFO |     201911: 1 filas OK
+2026-04-05 22:55:40,945 | INFO |     201912: 1 filas OK
+2026-04-05 22:55:47,002 | INFO |     202001: 1 filas OK
+2026-04-05 22:55:53,055 | INFO |     202002: 1 filas OK
+2026-04-05 22:55:59,113 | INFO |     202003: 1 filas OK
+2026-04-05 22:56:05,166 | INFO |     202004: 1 filas OK
+2026-04-05 22:56:11,224 | INFO |     202005: 1 filas OK
+2026-04-05 22:56:17,276 | INFO |     202006: 1 filas OK
+2026-04-05 22:56:23,329 | INFO |     202007: 1 filas OK
+2026-04-05 22:56:29,386 | INFO |     202008: 1 filas OK
+2026-04-05 22:56:35,442 | INFO |     202009: 1 filas OK
+2026-04-05 22:56:41,495 | INFO |     202010: 1 filas OK
+2026-04-05 22:56:47,548 | INFO |     202011: 1 filas OK
+2026-04-05 22:56:53,602 | INFO |     202012: 1 filas OK
+2026-04-05 22:56:59,655 | INFO |     202101: 1 filas OK
+2026-04-05 22:57:05,705 | INFO |     202102: 1 filas OK
+2026-04-05 22:57:11,760 | INFO |     202103: 1 filas OK
+2026-04-05 22:57:17,812 | INFO |     202104: 1 filas OK
+2026-04-05 22:57:23,865 | INFO |     202105: 1 filas OK
+2026-04-05 22:57:29,914 | INFO |     202106: 1 filas OK
+2026-04-05 22:57:35,963 | INFO |     202107: 1 filas OK
+2026-04-05 22:57:42,014 | INFO |     202108: 1 filas OK
+2026-04-05 22:57:48,062 | INFO |     202109: 1 filas OK
+2026-04-05 22:57:54,113 | INFO |     202110: 1 filas OK
+2026-04-05 22:58:00,164 | INFO |     202111: 1 filas OK
+2026-04-05 22:58:06,216 | INFO |     202112: 1 filas OK
+2026-04-05 22:58:12,265 | INFO |     202201: 1 filas OK
+2026-04-05 22:58:18,321 | INFO |     202202: 1 filas OK
+2026-04-05 22:58:24,383 | INFO |     202203: 1 filas OK
+2026-04-05 22:58:30,439 | INFO |     202204: 1 filas OK
+2026-04-05 22:58:36,494 | INFO |     202205: 1 filas OK
+2026-04-05 22:58:42,567 | INFO |     202308: 32 filas OK
+2026-04-05 22:58:48,635 | INFO |     202309: 31 filas OK
+2026-04-05 22:58:54,744 | INFO |     202310: 32 filas OK
+2026-04-05 22:59:00,836 | INFO |     202311: 31 filas OK
+2026-04-05 22:59:06,920 | INFO |     202312: 32 filas OK
+2026-04-05 22:59:12,992 | INFO |     202402: 1 filas OK
+2026-04-05 22:59:19,082 | INFO |     202403: 32 filas OK
+2026-04-05 22:59:25,515 | INFO |     202404: 31 filas OK
+2026-04-05 22:59:31,585 | INFO |     202405: 32 filas OK
+2026-04-05 22:59:37,656 | INFO |     202406: 31 filas OK
+2026-04-05 22:59:43,737 | INFO |     202407: 32 filas OK
+2026-04-05 22:59:49,812 | INFO |     202408: 32 filas OK
+2026-04-05 22:59:55,881 | INFO |     202409: 31 filas OK
+2026-04-05 23:00:01,931 | INFO |     202503: 1 filas OK
+2026-04-05 23:00:08,005 | INFO |     202504: 31 filas OK
+2026-04-05 23:00:14,076 | INFO |     202505: 32 filas OK
+2026-04-05 23:00:14,159 | INFO |   GUARDADO: Seda_Loreto_HID_HLM/2018.csv (3 filas)
+2026-04-05 23:00:14,162 | INFO |   GUARDADO: Seda_Loreto_HID_HLM/2019.csv (12 filas)
+2026-04-05 23:00:14,163 | INFO |   GUARDADO: Seda_Loreto_HID_HLM/2020.csv (12 filas)
+2026-04-05 23:00:14,165 | INFO |   GUARDADO: Seda_Loreto_HID_HLM/2021.csv (12 filas)
+2026-04-05 23:00:14,167 | INFO |   GUARDADO: Seda_Loreto_HID_HLM/2022.csv (5 filas)
+2026-04-05 23:00:14,170 | INFO |   GUARDADO: Seda_Loreto_HID_HLM/2023.csv (158 filas)
+2026-04-05 23:00:14,176 | INFO |   GUARDADO: Seda_Loreto_HID_HLM/2024.csv (222 filas)
+2026-04-05 23:00:14,179 | INFO |   GUARDADO: Seda_Loreto_HID_HLM/2025.csv (64 filas)
+2026-04-05 23:00:14,180 | INFO | 
+[7/66] Angamos MET CO
+2026-04-05 23:00:29,494 | INFO |   Meses en rango: 60/60
+2026-04-05 23:00:35,612 | INFO |     202103: 32 filas OK
+2026-04-05 23:00:41,717 | INFO |     202104: 31 filas OK
+2026-04-05 23:00:47,821 | INFO |     202105: 32 filas OK
+2026-04-05 23:00:53,916 | INFO |     202106: 31 filas OK
+2026-04-05 23:01:00,029 | INFO |     202107: 32 filas OK
+2026-04-05 23:01:06,136 | INFO |     202108: 32 filas OK
+2026-04-05 23:01:12,248 | INFO |     202109: 31 filas OK
+2026-04-05 23:01:18,368 | INFO |     202110: 32 filas OK
+2026-04-05 23:01:24,463 | INFO |     202111: 31 filas OK
+2026-04-05 23:01:30,572 | INFO |     202112: 32 filas OK
+2026-04-05 23:01:36,697 | INFO |     202201: 32 filas OK
+2026-04-05 23:01:42,826 | INFO |     202202: 29 filas OK
+2026-04-05 23:01:48,927 | INFO |     202203: 32 filas OK
+2026-04-05 23:01:55,041 | INFO |     202204: 31 filas OK
+2026-04-05 23:02:01,153 | INFO |     202205: 32 filas OK
+2026-04-05 23:02:07,253 | INFO |     202206: 31 filas OK
+2026-04-05 23:02:13,359 | INFO |     202207: 32 filas OK
+2026-04-05 23:02:19,476 | INFO |     202208: 32 filas OK
+2026-04-05 23:02:25,803 | INFO |     202209: 31 filas OK
+2026-04-05 23:02:31,913 | INFO |     202210: 32 filas OK
+2026-04-05 23:02:38,015 | INFO |     202211: 31 filas OK
+2026-04-05 23:02:44,120 | INFO |     202212: 32 filas OK
+2026-04-05 23:02:50,215 | INFO |     202301: 32 filas OK
+2026-04-05 23:02:56,306 | INFO |     202302: 29 filas OK
+2026-04-05 23:03:02,407 | INFO |     202303: 32 filas OK
+2026-04-05 23:03:08,499 | INFO |     202304: 31 filas OK
+2026-04-05 23:03:14,599 | INFO |     202305: 32 filas OK
+2026-04-05 23:03:20,694 | INFO |     202306: 31 filas OK
+2026-04-05 23:03:26,793 | INFO |     202307: 32 filas OK
+2026-04-05 23:03:32,886 | INFO |     202308: 32 filas OK
+2026-04-05 23:03:38,991 | INFO |     202309: 31 filas OK
+2026-04-05 23:03:45,090 | INFO |     202310: 32 filas OK
+2026-04-05 23:03:51,184 | INFO |     202311: 31 filas OK
+2026-04-05 23:03:57,283 | INFO |     202312: 32 filas OK
+2026-04-05 23:04:03,378 | INFO |     202401: 32 filas OK
+2026-04-05 23:04:09,472 | INFO |     202402: 30 filas OK
+2026-04-05 23:04:15,569 | INFO |     202403: 32 filas OK
+2026-04-05 23:04:21,659 | INFO |     202404: 31 filas OK
+2026-04-05 23:04:27,779 | INFO |     202405: 32 filas OK
+2026-04-05 23:04:33,876 | INFO |     202406: 31 filas OK
+2026-04-05 23:04:40,055 | INFO |     202407: 32 filas OK
+2026-04-05 23:04:46,162 | INFO |     202408: 32 filas OK
+2026-04-05 23:04:52,258 | INFO |     202409: 31 filas OK
+2026-04-05 23:04:58,350 | INFO |     202410: 32 filas OK
+2026-04-05 23:05:04,446 | INFO |     202411: 31 filas OK
+2026-04-05 23:05:10,536 | INFO |     202412: 32 filas OK
+2026-04-05 23:05:16,700 | INFO |     202501: 9 filas OK
+2026-04-05 23:05:22,799 | INFO |     202502: 29 filas OK
+2026-04-05 23:05:28,889 | INFO |     202503: 32 filas OK
+2026-04-05 23:05:34,986 | INFO |     202504: 31 filas OK
+2026-04-05 23:05:41,113 | INFO |     202505: 32 filas OK
+2026-04-05 23:05:47,219 | INFO |     202506: 31 filas OK
+2026-04-05 23:05:53,327 | INFO |     202507: 32 filas OK
+2026-04-05 23:05:59,426 | INFO |     202508: 32 filas OK
+2026-04-05 23:06:05,522 | INFO |     202509: 31 filas OK
+2026-04-05 23:06:11,618 | INFO |     202510: 32 filas OK
+2026-04-05 23:06:17,725 | INFO |     202511: 31 filas OK
+2026-04-05 23:06:23,822 | INFO |     202512: 32 filas OK
+2026-04-05 23:06:29,917 | INFO |     202601: 32 filas OK
+2026-04-05 23:06:36,015 | INFO |     202602: 29 filas OK
+2026-04-05 23:06:36,105 | INFO |   GUARDADO: Angamos_MET_CO/2021.csv (316 filas)
+2026-04-05 23:06:36,110 | INFO |   GUARDADO: Angamos_MET_CO/2022.csv (377 filas)
+2026-04-05 23:06:36,113 | INFO |   GUARDADO: Angamos_MET_CO/2023.csv (377 filas)
+2026-04-05 23:06:36,117 | INFO |   GUARDADO: Angamos_MET_CO/2024.csv (378 filas)
+2026-04-05 23:06:36,119 | INFO |   GUARDADO: Angamos_MET_CO/2025.csv (354 filas)
+2026-04-05 23:06:36,122 | INFO |   GUARDADO: Angamos_MET_CO/2026.csv (61 filas)
+2026-04-05 23:06:36,123 | INFO | 
+[8/66] Angamos HID HLM
+2026-04-05 23:06:51,558 | INFO |   Meses en rango: 60/60
+2026-04-05 23:06:57,655 | INFO |     202103: 32 filas OK
+2026-04-05 23:07:03,778 | INFO |     202104: 31 filas OK
+2026-04-05 23:07:09,885 | INFO |     202105: 32 filas OK
+2026-04-05 23:07:16,087 | INFO |     202106: 31 filas OK
+2026-04-05 23:07:22,185 | INFO |     202107: 32 filas OK
+2026-04-05 23:07:28,284 | INFO |     202108: 32 filas OK
+2026-04-05 23:07:34,380 | INFO |     202109: 31 filas OK
+2026-04-05 23:07:40,482 | INFO |     202110: 32 filas OK
+2026-04-05 23:07:46,577 | INFO |     202111: 31 filas OK
+2026-04-05 23:07:52,701 | INFO |     202112: 32 filas OK
+2026-04-05 23:07:58,802 | INFO |     202201: 32 filas OK
+2026-04-05 23:08:04,904 | INFO |     202202: 29 filas OK
+2026-04-05 23:08:11,009 | INFO |     202203: 32 filas OK
+2026-04-05 23:08:17,106 | INFO |     202204: 31 filas OK
+2026-04-05 23:08:23,206 | INFO |     202205: 32 filas OK
+2026-04-05 23:08:29,300 | INFO |     202206: 31 filas OK
+2026-04-05 23:08:35,397 | INFO |     202207: 32 filas OK
+2026-04-05 23:08:41,492 | INFO |     202208: 32 filas OK
+2026-04-05 23:08:47,594 | INFO |     202209: 31 filas OK
+2026-04-05 23:08:53,698 | INFO |     202210: 32 filas OK
+2026-04-05 23:08:59,793 | INFO |     202211: 31 filas OK
+2026-04-05 23:09:05,894 | INFO |     202212: 32 filas OK
+2026-04-05 23:09:11,991 | INFO |     202301: 32 filas OK
+2026-04-05 23:09:18,075 | INFO |     202302: 29 filas OK
+2026-04-05 23:09:24,162 | INFO |     202303: 32 filas OK
+2026-04-05 23:09:30,324 | INFO |     202304: 31 filas OK
+2026-04-05 23:09:36,422 | INFO |     202305: 32 filas OK
+2026-04-05 23:09:42,536 | INFO |     202306: 31 filas OK
+2026-04-05 23:09:48,666 | INFO |     202307: 32 filas OK
+2026-04-05 23:09:54,769 | INFO |     202308: 32 filas OK
+2026-04-05 23:10:00,861 | INFO |     202309: 31 filas OK
+2026-04-05 23:10:06,980 | INFO |     202310: 32 filas OK
+2026-04-05 23:10:13,076 | INFO |     202311: 31 filas OK
+2026-04-05 23:10:19,193 | INFO |     202312: 32 filas OK
+2026-04-05 23:10:25,286 | INFO |     202401: 32 filas OK
+2026-04-05 23:10:31,382 | INFO |     202402: 30 filas OK
+2026-04-05 23:10:37,476 | INFO |     202403: 32 filas OK
+2026-04-05 23:10:43,573 | INFO |     202404: 31 filas OK
+2026-04-05 23:10:49,670 | INFO |     202405: 32 filas OK
+2026-04-05 23:10:55,766 | INFO |     202406: 31 filas OK
+2026-04-05 23:11:01,858 | INFO |     202407: 32 filas OK
+2026-04-05 23:11:07,957 | INFO |     202408: 32 filas OK
+2026-04-05 23:11:14,052 | INFO |     202409: 31 filas OK
+2026-04-05 23:11:20,150 | INFO |     202410: 32 filas OK
+2026-04-05 23:11:26,258 | INFO |     202411: 31 filas OK
+2026-04-05 23:11:32,355 | INFO |     202412: 32 filas OK
+2026-04-05 23:11:38,461 | INFO |     202501: 32 filas OK
+2026-04-05 23:11:44,656 | INFO |     202502: 29 filas OK
+2026-04-05 23:11:50,749 | INFO |     202503: 32 filas OK
+2026-04-05 23:11:56,844 | INFO |     202504: 31 filas OK
+2026-04-05 23:12:02,937 | INFO |     202505: 32 filas OK
+2026-04-05 23:12:09,036 | INFO |     202506: 31 filas OK
+2026-04-05 23:12:15,128 | INFO |     202507: 32 filas OK
+2026-04-05 23:12:21,232 | INFO |     202508: 32 filas OK
+2026-04-05 23:12:27,330 | INFO |     202509: 31 filas OK
+2026-04-05 23:12:33,426 | INFO |     202510: 32 filas OK
+2026-04-05 23:12:39,519 | INFO |     202511: 31 filas OK
+2026-04-05 23:12:45,629 | INFO |     202512: 32 filas OK
+2026-04-05 23:12:51,724 | INFO |     202601: 32 filas OK
+2026-04-05 23:12:57,820 | INFO |     202602: 29 filas OK
+2026-04-05 23:12:57,912 | INFO |   GUARDADO: Angamos_HID_HLM/2021.csv (316 filas)
+2026-04-05 23:12:57,915 | INFO |   GUARDADO: Angamos_HID_HLM/2022.csv (377 filas)
+2026-04-05 23:12:57,919 | INFO |   GUARDADO: Angamos_HID_HLM/2023.csv (377 filas)
+2026-04-05 23:12:57,923 | INFO |   GUARDADO: Angamos_HID_HLM/2024.csv (378 filas)
+2026-04-05 23:12:57,926 | INFO |   GUARDADO: Angamos_HID_HLM/2025.csv (377 filas)
+2026-04-05 23:12:57,928 | INFO |   GUARDADO: Angamos_HID_HLM/2026.csv (61 filas)
+2026-04-05 23:12:57,929 | INFO | 
+[9/66] Borja MET PLU
+2026-04-05 23:13:13,502 | INFO |   Meses en rango: 60/60
+2026-04-05 23:13:19,579 | INFO |     202103: 32 filas OK
+2026-04-05 23:13:25,656 | INFO |     202104: 31 filas OK
+2026-04-05 23:13:31,734 | INFO |     202105: 32 filas OK
+2026-04-05 23:13:37,821 | INFO |     202106: 31 filas OK
+2026-04-05 23:13:43,910 | INFO |     202107: 32 filas OK
+2026-04-05 23:13:49,991 | INFO |     202108: 32 filas OK
+2026-04-05 23:13:56,075 | INFO |     202109: 31 filas OK
+2026-04-05 23:14:02,158 | INFO |     202110: 32 filas OK
+2026-04-05 23:14:08,237 | INFO |     202111: 31 filas OK
+2026-04-05 23:14:14,328 | INFO |     202112: 32 filas OK
+2026-04-05 23:14:20,403 | INFO |     202201: 32 filas OK
+2026-04-05 23:14:26,476 | INFO |     202202: 29 filas OK
+2026-04-05 23:14:32,558 | INFO |     202203: 32 filas OK
+2026-04-05 23:14:38,634 | INFO |     202204: 31 filas OK
+2026-04-05 23:14:44,711 | INFO |     202205: 32 filas OK
+2026-04-05 23:14:50,795 | INFO |     202206: 31 filas OK
+2026-04-05 23:14:56,970 | INFO |     202207: 32 filas OK
+2026-04-05 23:15:03,048 | INFO |     202208: 32 filas OK
+2026-04-05 23:15:09,126 | INFO |     202209: 31 filas OK
+2026-04-05 23:15:15,219 | INFO |     202210: 32 filas OK
+2026-04-05 23:15:21,313 | INFO |     202211: 31 filas OK
+2026-04-05 23:15:27,395 | INFO |     202212: 32 filas OK
+2026-04-05 23:15:33,481 | INFO |     202301: 32 filas OK
+2026-04-05 23:15:39,558 | INFO |     202302: 29 filas OK
+2026-04-05 23:15:45,650 | INFO |     202303: 32 filas OK
+2026-04-05 23:15:51,731 | INFO |     202304: 31 filas OK
+2026-04-05 23:15:57,781 | INFO |     202305: 2 filas OK
+2026-04-05 23:16:03,834 | INFO |     202306: 4 filas OK
+2026-04-05 23:16:09,889 | INFO |     202307: 2 filas OK
+2026-04-05 23:16:15,945 | INFO |     202308: 6 filas OK
+2026-04-05 23:16:22,002 | INFO |     202309: 3 filas OK
+2026-04-05 23:16:28,052 | INFO |     202310: 2 filas OK
+2026-04-05 23:16:34,106 | INFO |     202311: 2 filas OK
+2026-04-05 23:16:40,162 | INFO |     202312: 3 filas OK
+2026-04-05 23:16:46,240 | INFO |     202401: 32 filas OK
+2026-04-05 23:16:52,316 | INFO |     202402: 30 filas OK
+2026-04-05 23:16:58,394 | INFO |     202403: 32 filas OK
+2026-04-05 23:17:04,470 | INFO |     202404: 31 filas OK
+2026-04-05 23:17:10,547 | INFO |     202405: 32 filas OK
+2026-04-05 23:17:16,628 | INFO |     202406: 31 filas OK
+2026-04-05 23:17:22,705 | INFO |     202407: 32 filas OK
+2026-04-05 23:17:28,783 | INFO |     202408: 32 filas OK
+2026-04-05 23:17:34,862 | INFO |     202409: 31 filas OK
+2026-04-05 23:17:40,946 | INFO |     202410: 32 filas OK
+2026-04-05 23:17:47,034 | INFO |     202411: 31 filas OK
+2026-04-05 23:17:53,114 | INFO |     202412: 32 filas OK
+2026-04-05 23:17:59,383 | INFO |     202501: 32 filas OK
+2026-04-05 23:18:05,463 | INFO |     202502: 29 filas OK
+2026-04-05 23:18:11,552 | INFO |     202503: 32 filas OK
+2026-04-05 23:18:17,638 | INFO |     202504: 31 filas OK
+2026-04-05 23:18:23,717 | INFO |     202505: 32 filas OK
+2026-04-05 23:18:29,792 | INFO |     202506: 31 filas OK
+2026-04-05 23:18:35,891 | INFO |     202507: 32 filas OK
+2026-04-05 23:18:41,969 | INFO |     202508: 32 filas OK
+2026-04-05 23:18:48,050 | INFO |     202509: 31 filas OK
+2026-04-05 23:18:54,134 | INFO |     202510: 32 filas OK
+2026-04-05 23:19:00,221 | INFO |     202511: 31 filas OK
+2026-04-05 23:19:06,300 | INFO |     202512: 32 filas OK
+2026-04-05 23:19:12,449 | INFO |     202601: 32 filas OK
+2026-04-05 23:19:18,531 | INFO |     202602: 29 filas OK
+2026-04-05 23:19:18,544 | INFO |   GUARDADO: Borja_MET_PLU/2021.csv (316 filas)
+2026-04-05 23:19:18,547 | INFO |   GUARDADO: Borja_MET_PLU/2022.csv (377 filas)
+2026-04-05 23:19:18,549 | INFO |   GUARDADO: Borja_MET_PLU/2023.csv (148 filas)
+2026-04-05 23:19:18,552 | INFO |   GUARDADO: Borja_MET_PLU/2024.csv (378 filas)
+2026-04-05 23:19:18,554 | INFO |   GUARDADO: Borja_MET_PLU/2025.csv (377 filas)
+2026-04-05 23:19:18,556 | INFO |   GUARDADO: Borja_MET_PLU/2026.csv (61 filas)
+2026-04-05 23:19:18,556 | INFO | 
+[10/66] El Estrecho MET CO
+2026-04-05 23:19:34,167 | INFO |   Meses en rango: 60/60
+2026-04-05 23:19:40,269 | INFO |     202011: 31 filas OK
+2026-04-05 23:19:46,365 | INFO |     202012: 32 filas OK
+2026-04-05 23:19:52,472 | INFO |     202101: 32 filas OK
+2026-04-05 23:19:58,574 | INFO |     202102: 29 filas OK
+2026-04-05 23:20:04,667 | INFO |     202103: 32 filas OK
+2026-04-05 23:20:10,760 | INFO |     202104: 31 filas OK
+2026-04-05 23:20:16,847 | INFO |     202105: 32 filas OK
+2026-04-05 23:20:22,943 | INFO |     202106: 31 filas OK
+2026-04-05 23:20:29,033 | INFO |     202107: 32 filas OK
+2026-04-05 23:20:35,127 | INFO |     202109: 31 filas OK
+2026-04-05 23:20:41,217 | INFO |     202110: 32 filas OK
+2026-04-05 23:20:47,310 | INFO |     202111: 31 filas OK
+2026-04-05 23:20:53,403 | INFO |     202112: 32 filas OK
+2026-04-05 23:20:59,512 | INFO |     202201: 32 filas OK
+2026-04-05 23:21:05,597 | INFO |     202202: 29 filas OK
+2026-04-05 23:21:11,693 | INFO |     202203: 32 filas OK
+2026-04-05 23:21:17,784 | INFO |     202204: 31 filas OK
+2026-04-05 23:21:23,890 | INFO |     202205: 32 filas OK
+2026-04-05 23:21:29,998 | INFO |     202206: 31 filas OK
+2026-04-05 23:21:36,098 | INFO |     202207: 32 filas OK
+2026-04-05 23:21:42,215 | INFO |     202208: 32 filas OK
+2026-04-05 23:21:48,463 | INFO |     202209: 31 filas OK
+2026-04-05 23:21:54,554 | INFO |     202210: 32 filas OK
+2026-04-05 23:22:00,643 | INFO |     202211: 31 filas OK
+2026-04-05 23:22:06,732 | INFO |     202212: 32 filas OK
+2026-04-05 23:22:12,839 | INFO |     202301: 32 filas OK
+2026-04-05 23:22:18,930 | INFO |     202302: 29 filas OK
+2026-04-05 23:22:25,033 | INFO |     202303: 32 filas OK
+2026-04-05 23:22:31,128 | INFO |     202304: 31 filas OK
+2026-04-05 23:22:37,225 | INFO |     202305: 32 filas OK
+2026-04-05 23:22:43,339 | INFO |     202306: 31 filas OK
+2026-04-05 23:22:49,447 | INFO |     202307: 32 filas OK
+2026-04-05 23:22:55,547 | INFO |     202308: 32 filas OK
+2026-04-05 23:23:01,644 | INFO |     202310: 32 filas OK
+2026-04-05 23:23:07,737 | INFO |     202311: 31 filas OK
+2026-04-05 23:23:13,835 | INFO |     202312: 32 filas OK
+2026-04-05 23:23:19,945 | INFO |     202401: 32 filas OK
+2026-04-05 23:23:26,051 | INFO |     202402: 30 filas OK
+2026-04-05 23:23:32,149 | INFO |     202403: 32 filas OK
+2026-04-05 23:23:38,248 | INFO |     202404: 31 filas OK
+2026-04-05 23:23:44,348 | INFO |     202405: 32 filas OK
+2026-04-05 23:23:50,444 | INFO |     202406: 31 filas OK
+2026-04-05 23:23:56,550 | INFO |     202407: 32 filas OK
+2026-04-05 23:24:02,794 | INFO |     202408: 32 filas OK
+2026-04-05 23:24:08,892 | INFO |     202410: 32 filas OK
+2026-04-05 23:24:14,986 | INFO |     202411: 31 filas OK
+2026-04-05 23:24:21,213 | INFO |     202412: 32 filas OK
+2026-04-05 23:24:27,372 | INFO |     202501: 32 filas OK
+2026-04-05 23:24:33,530 | INFO |     202502: 29 filas OK
+2026-04-05 23:24:39,668 | INFO |     202503: 32 filas OK
+2026-04-05 23:24:45,824 | INFO |     202504: 31 filas OK
+2026-04-05 23:24:52,029 | INFO |     202505: 32 filas OK
+2026-04-05 23:24:58,197 | INFO |     202506: 31 filas OK
+2026-04-05 23:25:04,319 | INFO |     202507: 32 filas OK
+2026-04-05 23:25:10,464 | INFO |     202508: 32 filas OK
+2026-04-05 23:25:16,591 | INFO |     202509: 31 filas OK
+2026-04-05 23:25:22,705 | INFO |     202510: 32 filas OK
+2026-04-05 23:25:28,841 | INFO |     202511: 31 filas OK
+2026-04-05 23:25:34,947 | INFO |     202512: 32 filas OK
+2026-04-05 23:25:41,054 | INFO |     202601: 32 filas OK
+2026-04-05 23:25:41,386 | INFO |   GUARDADO: El_Estrecho_MET_CO/2020.csv (63 filas)
+2026-04-05 23:25:41,392 | INFO |   GUARDADO: El_Estrecho_MET_CO/2021.csv (345 filas)
+2026-04-05 23:25:41,400 | INFO |   GUARDADO: El_Estrecho_MET_CO/2022.csv (377 filas)
+2026-04-05 23:25:41,404 | INFO |   GUARDADO: El_Estrecho_MET_CO/2023.csv (346 filas)
+2026-04-05 23:25:41,408 | INFO |   GUARDADO: El_Estrecho_MET_CO/2024.csv (347 filas)
+2026-04-05 23:25:41,411 | INFO |   GUARDADO: El_Estrecho_MET_CO/2025.csv (377 filas)
+2026-04-05 23:25:41,416 | INFO |   GUARDADO: El_Estrecho_MET_CO/2026.csv (32 filas)
+2026-04-05 23:25:41,416 | INFO | 
+[11/66] El Estrecho HID HLM
+2026-04-05 23:25:57,050 | INFO |   Meses en rango: 60/60
+2026-04-05 23:26:03,269 | INFO |     202011: 31 filas OK
+2026-04-05 23:26:09,400 | INFO |     202012: 32 filas OK
+2026-04-05 23:26:15,513 | INFO |     202101: 32 filas OK
+2026-04-05 23:26:21,642 | INFO |     202102: 29 filas OK
+2026-04-05 23:26:27,754 | INFO |     202103: 32 filas OK
+2026-04-05 23:26:34,303 | INFO |     202104: 31 filas OK
+2026-04-05 23:26:40,414 | INFO |     202105: 32 filas OK
+2026-04-05 23:26:46,530 | INFO |     202106: 31 filas OK
+2026-04-05 23:26:52,656 | INFO |     202107: 32 filas OK
+2026-04-05 23:26:58,768 | INFO |     202109: 31 filas OK
+2026-04-05 23:27:04,892 | INFO |     202110: 32 filas OK
+2026-04-05 23:27:10,998 | INFO |     202111: 31 filas OK
+2026-04-05 23:27:17,157 | INFO |     202112: 32 filas OK
+2026-04-05 23:27:23,277 | INFO |     202201: 32 filas OK
+2026-04-05 23:27:29,400 | INFO |     202202: 29 filas OK
+2026-04-05 23:27:35,523 | INFO |     202203: 32 filas OK
+2026-04-05 23:27:41,628 | INFO |     202204: 31 filas OK
+2026-04-05 23:27:47,778 | INFO |     202205: 32 filas OK
+2026-04-05 23:27:53,916 | INFO |     202206: 31 filas OK
+2026-04-05 23:28:00,090 | INFO |     202207: 32 filas OK
+2026-04-05 23:28:06,201 | INFO |     202208: 32 filas OK
+2026-04-05 23:28:12,330 | INFO |     202209: 31 filas OK
+2026-04-05 23:28:18,447 | INFO |     202210: 32 filas OK
+2026-04-05 23:28:24,547 | INFO |     202211: 31 filas OK
+2026-04-05 23:28:30,743 | INFO |     202212: 32 filas OK
+2026-04-05 23:28:37,012 | INFO |     202301: 32 filas OK
+2026-04-05 23:28:43,250 | INFO |     202302: 29 filas OK
+2026-04-05 23:28:49,717 | INFO |     202303: 32 filas OK
+2026-04-05 23:28:55,849 | INFO |     202304: 31 filas OK
+2026-04-05 23:29:01,948 | INFO |     202305: 32 filas OK
+2026-04-05 23:29:08,038 | INFO |     202306: 31 filas OK
+2026-04-05 23:29:14,129 | INFO |     202307: 32 filas OK
+2026-04-05 23:29:20,231 | INFO |     202308: 32 filas OK
